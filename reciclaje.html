@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Reciclar también es transformar | Managua Respira</title>
+    <meta name="description" content="Iniciativas de reciclaje en Managua, Nicaragua."/>
+
+    <link href="imagenes/favicon.png" rel="icon"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
+    <link href="vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet"/>
+    <link href="css/main.css" rel="stylesheet"/>
+    <link href="css/style.css" rel="stylesheet"/>
+
+    <style>
+        /* PRESENTACIÓN */
+
+        .reciclaje-hero {
+            position: relative;
+            padding: 85px 0;
+            background:
+                linear-gradient(110deg, rgba(13,55,42,.96), rgba(24,105,70,.78)),
+                url('imagenes/img_40.jpg') center/cover;
+            color: white;
+        }
+
+        .reciclaje-hero h1 {
+            font-family: 'Manrope', sans-serif;
+            font-size: clamp(30px, 4vw, 46px);
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .reciclaje-hero p {
+            font-size: 17px;
+            line-height: 1.8;
+            max-width: 600px;
+        }
+
+        .reciclaje-hero img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 18px;
+            box-shadow: 0 15px 35px rgba(0,0,0,.2);
+        }
+
+        /* INTRODUCCIÓN */
+
+        .reciclaje-intro {
+            text-align: center;
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .reciclaje-intro h2 {
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .reciclaje-intro p {
+            line-height: 1.9;
+            color: #666;
+            font-size: 16px;
+        }
+
+        /* INICIATIVAS */
+
+        .iniciativas-titulo {
+            text-align: center;
+            margin-bottom: 55px;
+        }
+
+        .iniciativas-titulo h2 {
+            font-weight: 800;
+            color: #244c39;
+        }
+
+        .iniciativa {
+            margin-bottom: 65px;
+            align-items: center;
+        }
+
+        .iniciativa h3 {
+            font-weight: 800;
+            color: #28563e;
+            margin-bottom: 18px;
+        }
+
+        .iniciativa p {
+            color: #626262;
+            line-height: 1.9;
+            font-size: 16px;
+        }
+
+        .iniciativa img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0,0,0,.10);
+        }
+
+        .iniciativa-imagen-grande img {
+            height: 350px;
+        }
+
+        .iniciativa-destacada {
+            background: #f1f7f1;
+            padding: 35px;
+            border-radius: 18px;
+        }
+
+        .etiqueta-reciclaje {
+            display: inline-block;
+            background: #e5f1e7;
+            color: #28623e;
+            padding: 7px 15px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+
+        .reciclaje-cierre {
+            background: #244c39;
+            color: white;
+            padding: 45px 25px;
+            border-radius: 18px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .reciclaje-cierre h3 {
+            font-weight: 800;
+        }
+
+        .reciclaje-cierre p {
+            line-height: 1.8;
+            max-width: 750px;
+            margin: 15px auto 0;
+        }
+
+        @media(max-width: 767px) {
+            .reciclaje-hero {
+                padding: 55px 0;
+            }
+
+            .reciclaje-hero img {
+                height: 230px;
+                margin-top: 25px;
+            }
+
+            .iniciativa img {
+                height: 230px;
+                margin-top: 15px;
+            }
+
+            .iniciativa-destacada {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ENCABEZADO ORIGINAL -->
+
+<header class="header d-flex align-items-center sticky-top" id="header">
+    <div class="container-xl d-flex align-items-center justify-content-between">
+
+        <a class="logo d-flex align-items-center" href="index.html">
+            <span class="brand-mark">
+                <i class="bi bi-recycle"></i>
+            </span>
+
+            <span class="sitename">
+                Managua <b>Respira</b>
+            </span>
+        </a>
+
+        <nav class="navmenu" id="navmenu">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="contaminacion.html">Contaminación</a></li>
+                <li><a href="situacion-2025.html">Situación 2025</a></li>
+                <li><a href="tipos-contaminacion.html">Tipos de contaminación</a></li>
+                <li><a class="active" href="reciclaje.html">Reciclaje</a></li>
+                <li><a href="clasificacion.html">Clasificación de residuos</a></li>
+                <li><a href="soluciones.html">Soluciones</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+
+            <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+    </div>
+</header>
+
+
+<main>
+
+    <!-- PRESENTACIÓN PRINCIPAL -->
+
+    <section class="reciclaje-hero">
+        <div class="container">
+            <div class="row align-items-center g-4">
+
+                <div class="col-lg-6">
+                    <span class="eyebrow">
+                        MANAGUA · 2025
+                    </span>
+
+                    <h1>
+                        Reciclar también es transformar
+                    </h1>
+
+                    <p>
+                        Descubre cómo las iniciativas de reciclaje
+                        contribuyen al aprovechamiento de los
+                        residuos y a la protección del medio ambiente.
+                    </p>
+
+                    <div class="crumb">
+                        <a href="index.html">Inicio</a>
+                        <i class="bi bi-chevron-right"></i>
+                        Reciclaje
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+          <div class="imagen-degradado">
+    <img
+        src="imagenes/img-40.jpg"
+        alt="Iniciativa de reciclaje y aprovechamiento de materiales">
+</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- INTRODUCCIÓN -->
+
+    <section class="section-pad">
+        <div class="container">
+
+            <div class="reciclaje-intro">
+
+                <span class="eyebrow green">
+                    EDUCACIÓN AMBIENTAL
+                </span>
+
+                <h2>
+                    Reciclar también es transformar:
+                    <em>entender para actuar.</em>
+                </h2>
+
+                <p>
+                    El reciclaje permite recuperar materiales que
+                    pueden aprovecharse nuevamente para elaborar
+                    otros productos. Esta práctica ayuda a reducir
+                    los residuos y promueve una mayor responsabilidad
+                    ambiental en las comunidades.
+                </p>
+
+                <p>
+                    Conocer los proyectos e iniciativas que se
+                    desarrollan en nuestro entorno permite comprender
+                    la importancia de participar en una cultura
+                    de aprovechamiento y cuidado de los recursos.
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PRINCIPALES INICIATIVAS -->
+
+    <section class="section-pad pt-0">
+        <div class="container">
+
+            <div class="iniciativas-titulo">
+                <span class="eyebrow green">
+                    PROYECTOS AMBIENTALES
+                </span>
+
+                <h2>
+                    Principales iniciativas de reciclaje en Managua
+                </h2>
+
+                <p>
+                    Conoce algunos proyectos relacionados con
+                    la recuperación y el aprovechamiento de residuos.
+                </p>
+            </div>
+
+
+            <!-- INICIATIVA 1 -->
+
+            <div class="row iniciativa g-5">
+
+                <div class="col-lg-7">
+                    <span class="etiqueta-reciclaje">
+                        INICIATIVA 01
+                    </span>
+
+                    <h3>
+                        Reciclaje Nacional
+                    </h3>
+
+                    <p>
+                        Aquí puedes escribir la información sobre
+                        Reciclaje Nacional. Explica en qué consiste
+                        esta iniciativa, cuáles son sus objetivos
+                        y qué actividades realiza para promover
+                        la recuperación de materiales reciclables.
+                    </p>
+
+                    <p>
+                        También puedes agregar información sobre
+                        su importancia para la gestión de residuos
+                        y su contribución al cuidado ambiental.
+                    </p>
+                </div>
+
+                <div class="col-lg-5">
+                    <img
+                        src="imagenes/img-37.png"
+                        alt="Iniciativa de Reciclaje Nacional">
+                </div>
+
+            </div>
+
+
+            <!-- INICIATIVA 2 -->
+
+            <div class="row iniciativa g-5 align-items-center">
+
+                <div class="col-lg-12">
+                    <span class="etiqueta-reciclaje">
+                        INICIATIVA 02
+                    </span>
+
+                    <h3>
+                        Ecotón 2025 (abril - agosto)
+                    </h3>
+
+                    <p>
+                        En este apartado coloca la información
+                        correspondiente al Ecotón 2025. Describe
+                        su propósito, las actividades que se
+                        realizaron y la manera en que busca
+                        fomentar la participación ciudadana
+                        en el reciclaje.
+                    </p>
+
+                    <p>
+                        Puedes incluir aquí datos sobre los
+                        materiales recolectados, las jornadas
+                        ambientales y los resultados del proyecto,
+                        siempre que estén respaldados por tu fuente.
+                    </p>
+                </div>
+
+                <div class="col-lg-12 iniciativa-imagen-grande">
+                    <img
+                        src="imagenes/img-38.jpg"
+                        alt="Actividades del Ecotón 2025">
+                </div>
+
+            </div>
+
+
+            <!-- INICIATIVA 3 -->
+
+            <div class="row iniciativa g-5 align-items-center">
+
+                <div class="col-lg-12">
+                    <span class="etiqueta-reciclaje">
+                        PARTICIPACIÓN AMBIENTAL
+                    </span>
+
+                    <h3>
+                        Acciones y participación ciudadana
+                    </h3>
+
+                    <p>
+                        Escribe aquí información sobre otras
+                        actividades relacionadas con el reciclaje.
+                        Puedes explicar cómo las personas,
+                        instituciones y comunidades pueden
+                        colaborar en la separación y recuperación
+                        de los residuos.
+                    </p>
+                </div>
+
+                <div class="col-lg-12 iniciativa-imagen-grande">
+                    <img
+                        src="imagenes/img-39.jpg"
+                        alt="Actividades de reciclaje y participación ambiental">
+                </div>
+
+            </div>
+
+
+            <!-- INICIATIVA 4: ECO BANCO -->
+
+            <div class="iniciativa-destacada">
+
+                <div class="row align-items-center g-4">
+
+                    <div class="col-lg-6">
+
+                        <span class="etiqueta-reciclaje">
+                            PROYECTO DE RECICLAJE
+                        </span>
+
+                        <h3>
+                            ECO BANCO: un proyecto de reciclaje
+                            con botellas
+                        </h3>
+
+                        <p>
+                            En este espacio coloca la información
+                            sobre ECO BANCO. Explica cómo funciona
+                            este proyecto, cuál es su objetivo
+                            y de qué manera utiliza las botellas
+                            como parte de sus actividades de reciclaje.
+                        </p>
+
+                        <p>
+                            También puedes mencionar la importancia
+                            de reutilizar los envases y promover
+                            la participación de la población
+                            en iniciativas ambientales.
+                        </p>
+
+                    </div>
+
+                    <div class="col-lg-6">
+
+                        <img
+                            src="imagenes/img-40.jpg"
+                            alt="Proyecto ECO BANCO y reciclaje de botellas">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- MENSAJE FINAL -->
+
+            <div class="reciclaje-cierre">
+
+                <i class="bi bi-recycle fs-1"></i>
+
+                <h3>
+                    Reciclar es una responsabilidad compartida
+                </h3>
+
+                <p>
+                    Cada acción cuenta. Separar los residuos,
+                    reutilizar materiales y apoyar las iniciativas
+                    ambientales son pasos importantes para
+                    construir comunidades más responsables
+                    con el medio ambiente.
+                </p>
+
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+
+<!-- PIE DE PÁGINA ORIGINAL -->
+
+<footer class="footer-principal">
+    <div class="container">
+        <div class="row gy-4">
+
+            <div class="col-lg-5 col-md-12">
+                <a href="index.html" class="footer-logo">
+                    <i class="bi bi-recycle"></i>
+                    Managua <span>Respira</span>
+                </a>
+
+                <p class="footer-descripcion">
+                    Proyecto académico de sensibilización
+                    ambiental sobre contaminación y reciclaje
+                    en Managua, con enfoque en el año 2025.
+                </p>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h4>Explora</h4>
+
+                <ul class="footer-enlaces">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="contaminacion.html">Contaminación</a></li>
+                    <li><a href="situacion-2025.html">Situación 2025</a></li>
+                    <li><a href="tipos-contaminacion.html">Tipos de contaminación</a></li>
+                    <li><a href="reciclaje.html">Reciclaje</a></li>
+                    <li><a href="clasificacion.html">Clasificación</a></li>
+                    <li><a href="soluciones.html">Soluciones</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <h4>Información</h4>
+
+                <p class="footer-texto">
+                    <i class="bi bi-geo-alt"></i>
+                    Managua, Nicaragua
+                </p>
+
+                <p class="footer-texto">
+                    <i class="bi bi-recycle"></i>
+                    Educación y conciencia ambiental
+                </p>
+
+                <p class="footer-texto">
+                    <a href="contacto.html">
+                        Conoce nuestro proyecto
+                    </a>
+                </p>
+            </div>
+
+        </div>
+
+        <div class="footer-final">
+            <p>
+                © 2025 Managua Respira |
+                Proyecto educativo ambiental
+            </p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

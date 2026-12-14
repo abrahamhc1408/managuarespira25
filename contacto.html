@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Contacto | Managua Respira</title>
+
+    <meta name="description"
+        content="Participa en el cambio y conoce cómo contribuir al cuidado ambiental de Managua.">
+
+    <link rel="icon" href="imagenes/img-49.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="css/main.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+
+<style>
+
+/* =====================================
+   PORTADA DE CONTACTO
+===================================== */
+
+.contacto-hero {
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    padding: 55px 0;
+    color: white;
+    background: linear-gradient(120deg, #0a3023, #286b4b);
+    overflow: hidden;
+}
+
+.contacto-hero h1,
+.contacto-hero p,
+.contacto-hero .crumb {
+    color: white !important;
+}
+
+.contacto-hero h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    font-weight: 800;
+    line-height: 1.15;
+    margin: 18px 0;
+}
+
+.contacto-hero p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.contacto-hero .eyebrow {
+    color: #b9e5bd;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.contacto-hero .crumb {
+    margin-top: 20px;
+    font-size: 0.9rem;
+}
+
+.contacto-hero .crumb a {
+    color: #b9e5bd;
+    text-decoration: none;
+}
+
+/* IMAGEN DE PORTADA */
+
+.contacto-portada-img {
+    width: 100%;
+    height: 340px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.contacto-portada-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* DEGRADADO DE LA IMAGEN */
+
+.contacto-portada-img::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(10, 48, 35, 0.75),
+        rgba(10, 48, 35, 0.20),
+        transparent
+    );
+}
+
+/* =====================================
+   CONTENIDO PRINCIPAL
+===================================== */
+
+.contacto-contenido {
+    padding: 75px 0;
+    background: #ffffff;
+}
+
+.campana-intro {
+    max-width: 850px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.campana-intro .eyebrow {
+    color: #286b4b;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.campana-intro h2 {
+    color: #164b35;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 800;
+    font-size: clamp(1.9rem, 4vw, 2.7rem);
+    margin: 15px 0;
+}
+
+.campana-intro p {
+    color: #555;
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+/* =====================================
+   CAMPAÑA DE DENUNCIAS
+===================================== */
+
+.campana-card {
+    background: #edf6ef;
+    border-radius: 18px;
+    padding: 30px;
+    border-left: 5px solid #286b4b;
+    margin-bottom: 55px;
+}
+
+.campana-card h3 {
+    color: #164b35;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.campana-card p {
+    color: #405448;
+    line-height: 1.8;
+}
+
+.campana-card ul {
+    color: #405448;
+    line-height: 2;
+    padding-left: 22px;
+}
+
+.btn-denuncia {
+    display: inline-block;
+    background: #286b4b;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-denuncia:hover {
+    background: #164b35;
+    color: white;
+}
+
+/* =====================================
+   NOTICIA AMBIENTAL
+===================================== */
+
+.noticia-ambiental {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 25px;
+    align-items: center;
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+    margin: 55px 0;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.09);
+    border: 1px solid #e5eee7;
+}
+
+.noticia-imagen {
+    height: 100%;
+    min-height: 280px;
+    background: linear-gradient(135deg, #164b35, #70a77b);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 75px;
+}
+
+.noticia-contenido {
+    padding: 30px;
+}
+
+.noticia-etiqueta {
+    color: #286b4b;
+    font-weight: 800;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+}
+
+.noticia-contenido h3 {
+    color: #164b35;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 800;
+    font-size: 1.5rem;
+    margin: 12px 0;
+}
+
+.noticia-contenido p {
+    color: #59665d;
+    line-height: 1.8;
+}
+
+.noticia-fecha {
+    font-size: 0.85rem;
+    color: #777;
+}
+
+.btn-noticia {
+    display: inline-block;
+    background: #286b4b;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.btn-noticia:hover {
+    background: #164b35;
+    color: white;
+}
+
+/* =====================================
+   VIDEOS DE YOUTUBE
+===================================== */
+
+.videos-titulo {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.videos-titulo h2 {
+    color: #164b35;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 800;
+    font-size: 2rem;
+}
+
+.videos-titulo p {
+    color: #666;
+}
+
+.video-card {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto 30px;
+    text-decoration: none;
+    color: #164b35;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 22px rgba(0, 0, 0, 0.09);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.video-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.14);
+}
+
+.video-preview {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #102c21;
+}
+
+.video-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.video-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 68px;
+    height: 48px;
+    border-radius: 14px;
+    background: #e62117;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    transition: 0.3s;
+}
+
+.video-card:hover .video-play {
+    background: #b81710;
+    transform: translate(-50%, -50%) scale(1.1);
+}
+
+.video-info {
+    padding: 18px 22px;
+}
+
+.video-info h3 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.video-info p {
+    color: #777;
+    margin: 6px 0 0;
+    font-size: 0.9rem;
+}
+
+/* =====================================
+   FORMULARIO
+===================================== */
+
+.formulario-seccion {
+    padding-top: 30px;
+}
+
+.contact-form {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 35px;
+    background: #f7faf7;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+}
+
+.contact-form h2 {
+    color: #164b35;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.contact-form > p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.contact-form label {
+    color: #164b35;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.contact-form .form-control {
+    padding: 12px;
+    border: 1px solid #d5e2d8;
+    border-radius: 8px;
+}
+
+.contact-form .form-control:focus {
+    border-color: #286b4b;
+    box-shadow: 0 0 0 0.2rem rgba(40, 107, 75, 0.15);
+}
+
+.contact-form .btn-eco {
+    background: #286b4b;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.form-notice {
+    margin-top: 15px;
+    color: #164b35;
+    font-weight: 600;
+}
+
+/* =====================================
+   PIE DE PÁGINA
+===================================== */
+
+.footer-principal {
+    background: #102c21;
+    color: white;
+    padding: 55px 0 20px;
+}
+
+.footer-principal h4 {
+    color: white;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.footer-logo {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 800;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 18px;
+}
+
+.footer-logo span {
+    color: #9bd6a5;
+}
+
+.footer-descripcion,
+.footer-texto {
+    color: #d6e5dc;
+    line-height: 1.8;
+}
+
+.footer-enlaces {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-enlaces li {
+    margin-bottom: 10px;
+}
+
+.footer-enlaces a,
+.footer-texto a {
+    color: #d6e5dc;
+    text-decoration: none;
+}
+
+.footer-enlaces a:hover,
+.footer-texto a:hover {
+    color: #9bd6a5;
+}
+
+.footer-final {
+    border-top: 1px solid rgba(255,255,255,0.18);
+    text-align: center;
+    margin-top: 35px;
+    padding-top: 20px;
+}
+
+.footer-final p {
+    color: #d6e5dc;
+    margin: 0;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 767px) {
+
+    .contacto-hero {
+        padding: 50px 0;
+    }
+
+    .contacto-portada-img {
+        height: 230px;
+    }
+
+    .contacto-contenido {
+        padding: 50px 0;
+    }
+
+    .campana-card {
+        padding: 23px;
+    }
+
+    .noticia-ambiental {
+        grid-template-columns: 1fr;
+    }
+
+    .noticia-imagen {
+        min-height: 180px;
+    }
+
+    .noticia-contenido {
+        padding: 22px;
+    }
+
+    .contact-form {
+        padding: 23px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- =====================================
+     MENÚ DE NAVEGACIÓN
+===================================== -->
+
+<header class="header d-flex align-items-center sticky-top" id="header">
+
+    <div class="container-xl d-flex align-items-center justify-content-between">
+
+        <a class="logo d-flex align-items-center" href="index.html">
+
+            <span class="brand-mark">
+                <i class="bi bi-recycle"></i>
+            </span>
+
+            <span class="sitename">
+                Managua <b>Respira</b>
+            </span>
+
+        </a>
+
+        <nav class="navmenu" id="navmenu">
+
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="contaminacion.html">Contaminación</a></li>
+                <li><a href="situacion-2025.html">Situación 2025</a></li>
+                <li><a href="tipos-contaminacion.html">Tipos de contaminación</a></li>
+                <li><a href="reciclaje.html">Reciclaje</a></li>
+                <li><a href="clasificacion.html">Clasificación de residuos</a></li>
+                <li><a href="soluciones.html">Soluciones</a></li>
+                <li><a class="active" href="contacto.html">Contacto</a></li>
+            </ul>
+
+            <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<main>
+
+<!-- =====================================
+     PORTADA
+===================================== -->
+
+<section class="contacto-hero">
+
+    <div class="container">
+
+        <div class="row align-items-center g-4">
+
+            <div class="col-lg-6">
+
+                <span class="eyebrow">
+                    MANAGUA · 2025
+                </span>
+
+                <h1>
+                    Participa en el cambio
+                </h1>
+
+                <p>
+                    Tu participación puede marcar la diferencia.
+                    Comparte tus ideas, conoce las iniciativas ambientales
+                    y descubre cómo contribuir a una Managua más limpia y sostenible.
+                </p>
+
+                <div class="crumb">
+
+                    <a href="index.html">Inicio</a>
+
+                    <i class="bi bi-chevron-right"></i>
+
+                    Contacto
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <div class="contacto-portada-img">
+
+                    <img src="imagenes/img-49.jpg"
+                        alt="Participación ciudadana para cuidar Managua">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     CONTENIDO DE CONTACTO
+===================================== -->
+
+<section class="contacto-contenido">
+
+    <div class="container">
+
+        <!-- INTRODUCCIÓN -->
+
+        <div class="campana-intro">
+
+            <span class="eyebrow">
+                PROYECTO PARA CONCIENTIZAR
+            </span>
+
+            <h2>
+                Una ciudad se cuida entre todos
+            </h2>
+
+            <p>
+                La protección del medio ambiente es una responsabilidad
+                compartida que requiere la participación de toda la ciudadanía.
+                Mantener limpios los espacios públicos, separar correctamente
+                los residuos y evitar la contaminación son acciones que
+                contribuyen al bienestar de nuestra comunidad.
+
+                <br><br>
+
+                A través de esta sección queremos promover la participación,
+                compartir información de interés y brindar recursos que
+                permitan conocer cómo actuar frente a los problemas
+                ambientales que afectan a Managua.
+            </p>
+
+        </div>
+
+
+        <!-- CAMPAÑA DE DENUNCIAS -->
+
+        <div class="campana-card">
+
+            <h3>
+                <i class="bi bi-megaphone"></i>
+                ¡Denuncia los botaderos ilegales de basura!
+            </h3>
+
+            <p>
+                La acumulación de basura en terrenos baldíos, calles,
+                cauces y espacios públicos representa un problema para
+                el ambiente y la salud de la población. Estos sitios pueden
+                convertirse en focos de contaminación, generar malos olores,
+                atraer insectos y favorecer la obstrucción de los drenajes.
+            </p>
+
+            <p>
+                La participación ciudadana es fundamental para identificar
+                estos problemas y contribuir a que las autoridades
+                correspondientes puedan conocer la situación.
+                Si observas un botadero ilegal, puedes preparar un reporte
+                con información que facilite la ubicación del lugar.
+            </p>
+
+            <ul>
+                <li>Identifica la ubicación exacta o las referencias del lugar.</li>
+                <li>Describe brevemente el problema y el tipo de residuos observados.</li>
+                <li>Adjunta fotografías o videos únicamente si puedes hacerlo de manera segura.</li>
+                <li>Evita manipular los desechos o enfrentarte a otras personas.</li>
+                <li>Comunica la situación a través de los canales oficiales disponibles.</li>
+            </ul>
+
+            <p>
+                <strong>Contacto de WhatsApp difundido para reportes:</strong>
+                +505 8525-5188
+            </p>
+
+            <a class="btn-denuncia"
+                href="https://wa.me/50585255188"
+                target="_blank"
+                rel="noopener">
+
+                <i class="bi bi-whatsapp"></i>
+                Contactar por WhatsApp
+
+            </a>
+
+            <p class="mt-3 mb-0">
+                Antes de realizar un reporte, verifica que el número
+                continúe habilitado y corresponda al canal de atención
+                de la institución responsable.
+            </p>
+
+        </div>
+
+
+        <!-- NOTICIA AMBIENTAL -->
+
+        <article class="noticia-ambiental">
+
+            <div class="noticia-imagen">
+
+                <i class="bi bi-newspaper"></i>
+
+            </div>
+
+            <div class="noticia-contenido">
+
+                <span class="noticia-etiqueta">
+                    NOTICIA AMBIENTAL · TN8
+                </span>
+
+                <h3>
+                    ¡Oye Managua! Todos a unirse a la campaña
+                    “Vivir limpio, bonito y bien”
+                </h3>
+
+                <p class="noticia-fecha">
+                    Fuente: TN8 · Campaña de la Alcaldía de Managua.
+                </p>
+
+                <p>
+                    Las campañas de limpieza y educación ambiental
+                    representan una oportunidad para involucrar a
+                    la población en el cuidado de los espacios públicos.
+                    A través de diferentes iniciativas se busca promover
+                    mejores hábitos relacionados con la disposición
+                    de los residuos sólidos y la limpieza de la ciudad.
+                </p>
+
+                <p>
+                    La campaña “Vivir limpio, bonito y bien” destaca
+                    la importancia de mantener un entorno saludable
+                    y fomentar la responsabilidad compartida entre
+                    instituciones, familias y comunidades.
+                </p>
+
+                <p>
+                    Estas acciones recuerdan que el cuidado ambiental
+                    no depende únicamente de las autoridades: cada
+                    ciudadano puede contribuir evitando arrojar basura
+                    en las calles, utilizando adecuadamente los depósitos
+                    de residuos y participando en actividades comunitarias.
+                </p>
+
+                <a class="btn-noticia"
+                    href="https://www.tn8.ni/nacionales/oye-managua-todos-a-unirse-a-la-campana-vivir-limpio-bonito-y-bien/"
+                    target="_blank"
+                    rel="noopener">
+
+                    Leer noticia completa
+                    <i class="bi bi-arrow-up-right"></i>
+
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- VIDEOS -->
+
+        <div class="videos-titulo">
+
+            <span class="eyebrow green">
+                EDUCACIÓN AMBIENTAL
+            </span>
+
+            <h2>
+                Videos para concientizar
+            </h2>
+
+            <p>
+                El aprendizaje también puede comenzar a través
+                de recursos audiovisuales. Explora estos videos
+                y descubre por qué es importante proteger nuestro entorno.
+            </p>
+
+        </div>
+
+
+        <!-- VIDEO 1 -->
+
+        <a class="video-card"
+            href="https://www.youtube.com/watch?v=waP_rNAsFxs"
+            target="_blank"
+            rel="noopener">
+
+            <div class="video-preview">
+
+                <img src="https://img.youtube.com/vi/waP_rNAsFxs/hqdefault.jpg"
+                    alt="Vista previa del video ambiental 1"
+                    loading="lazy">
+
+                <span class="video-play">
+                    <i class="bi bi-play-fill"></i>
+                </span>
+
+            </div>
+
+            <div class="video-info">
+
+                <h3>Conciencia ambiental y cuidado de nuestro entorno</h3>
+
+                <p>
+                    <i class="bi bi-youtube"></i>
+                    Ver en YouTube
+                </p>
+
+            </div>
+
+        </a>
+
+
+        <!-- VIDEO 2 -->
+
+        <a class="video-card"
+            href="https://www.youtube.com/watch?v=LZDdxDXLSyM"
+            target="_blank"
+            rel="noopener">
+
+            <div class="video-preview">
+
+                <img src="https://img.youtube.com/vi/LZDdxDXLSyM/hqdefault.jpg"
+                    alt="Vista previa del video ambiental 2"
+                    loading="lazy">
+
+                <span class="video-play">
+                    <i class="bi bi-play-fill"></i>
+                </span>
+
+            </div>
+
+            <div class="video-info">
+
+                <h3>La importancia de reducir la contaminación</h3>
+
+                <p>
+                    <i class="bi bi-youtube"></i>
+                    Ver en YouTube
+                </p>
+
+            </div>
+
+        </a>
+
+
+        <!-- VIDEO 3 -->
+
+        <a class="video-card"
+            href="https://www.youtube.com/watch?v=zxNjaP8SoPQ"
+            target="_blank"
+            rel="noopener">
+
+            <div class="video-preview">
+
+                <img src="https://img.youtube.com/vi/zxNjaP8SoPQ/hqdefault.jpg"
+                    alt="Vista previa del video ambiental 3"
+                    loading="lazy">
+
+                <span class="video-play">
+                    <i class="bi bi-play-fill"></i>
+                </span>
+
+            </div>
+
+            <div class="video-info">
+
+                <h3>Acciones para proteger el medio ambiente</h3>
+
+                <p>
+                    <i class="bi bi-youtube"></i>
+                    Ver en YouTube
+                </p>
+
+            </div>
+
+        </a>
+
+
+        <!-- FORMULARIO -->
+
+        <div class="formulario-seccion">
+
+            <form class="contact-form" id="contactForm">
+
+                <h2>
+                    Envíanos un mensaje
+                </h2>
+
+                <p>
+                    ¿Tienes alguna idea, comentario o sugerencia?
+                    Nos interesa conocer tu opinión sobre el proyecto
+                    Managua Respira y las acciones que podemos promover
+                    para contribuir al cuidado del medio ambiente.
+                </p>
+
+                <div class="row g-3">
+
+                    <div class="col-md-6">
+
+                        <label for="name">Nombre</label>
+
+                        <input class="form-control"
+                            id="name"
+                            name="name"
+                            type="text"
+                            placeholder="Escribe tu nombre"
+                            required>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <label for="email">Correo electrónico</label>
+
+                        <input class="form-control"
+                            id="email"
+                            name="email"
+                            type="email"
+                            placeholder="ejemplo@correo.com"
+                            required>
+
+                    </div>
+
+                    <div class="col-12">
+
+                        <label for="subject">Asunto</label>
+
+                        <input class="form-control"
+                            id="subject"
+                            name="subject"
+                            type="text"
+                            placeholder="Escribe el asunto"
+                            required>
+
+                    </div>
+
+                    <div class="col-12">
+
+                        <label for="message">Mensaje</label>
+
+                        <textarea class="form-control"
+                            id="message"
+                            name="message"
+                            rows="5"
+                            placeholder="Escribe tu mensaje aquí..."
+                            required></textarea>
+
+                    </div>
+
+                    <div class="col-12">
+
+                        <button class="btn-eco" type="submit">
+
+                            Preparar mensaje
+                            <i class="bi bi-send"></i>
+
+                        </button>
+
+                        <div class="form-notice"
+                            id="formNotice"
+                            role="status"></div>
+
+                    </div>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- =====================================
+     PIE DE PÁGINA
+===================================== -->
+
+<footer class="footer-principal">
+
+    <div class="container">
+
+        <div class="row gy-4">
+
+            <!-- IDENTIDAD -->
+
+            <div class="col-lg-5 col-md-12">
+
+                <a href="index.html" class="footer-logo">
+
+                    <i class="bi bi-recycle"></i>
+
+                    Managua <span>Respira</span>
+
+                </a>
+
+                <p class="footer-descripcion">
+                    Proyecto académico de sensibilización
+                    ambiental sobre contaminación y reciclaje
+                    en Managua, con enfoque en el año 2025.
+                    Promovemos la educación, la participación
+                    ciudadana y la construcción de hábitos
+                    responsables con el medio ambiente.
+                </p>
+
+            </div>
+
+
+            <!-- NAVEGACIÓN -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <h4>Explora</h4>
+
+                <ul class="footer-enlaces">
+
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="contaminacion.html">Contaminación</a></li>
+                    <li><a href="situacion-2025.html">Situación 2025</a></li>
+                    <li><a href="tipos-contaminacion.html">Tipos de contaminación</a></li>
+                    <li><a href="reciclaje.html">Reciclaje</a></li>
+                    <li><a href="clasificacion.html">Clasificación</a></li>
+                    <li><a href="soluciones.html">Soluciones</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- INFORMACIÓN -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <h4>Información</h4>
+
+                <p class="footer-texto">
+                    <i class="bi bi-geo-alt"></i>
+                    Managua, Nicaragua
+                </p>
+
+                <p class="footer-texto">
+                    <i class="bi bi-recycle"></i>
+                    Educación y conciencia ambiental
+                </p>
+
+                <p class="footer-texto">
+                    <a href="contacto.html">
+                        Conoce nuestro proyecto
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-final">
+
+            <p>
+                © 2025 Managua Respira |
+                Proyecto educativo ambiental
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =====================================
+     JAVASCRIPT
+===================================== -->
+
+<script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    document.getElementById("formNotice").textContent =
+        "Gracias por tu mensaje. Este formulario es una demostración y no envía información a internet.";
+
+    this.reset();
+
+});
+
+</script>
+
+</body>
+</html>

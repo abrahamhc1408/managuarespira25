@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Clasificación de residuos | Managua Respira</title>
+
+    <meta name="description" content="Aprende a clasificar los residuos y descubre cómo separarlos para aprovecharlos mejor en Managua.">
+
+    <link rel="icon" href="imagenes/favicon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="css/main.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+
+    <style>
+        /* PORTADA */
+        .clasificacion-hero {
+            position: relative;
+            min-height: 390px;
+            display: flex;
+            align-items: center;
+            background:
+                linear-gradient(90deg, rgba(10, 48, 35, .88), rgba(10, 48, 35, .35)),
+                url("imagenes/img_46.jpg") center/cover no-repeat;
+            color: white;
+        }
+
+        .clasificacion-hero h1 {
+            max-width: 700px;
+            font-family: 'Manrope', sans-serif;
+            font-size: clamp(2.3rem, 5vw, 4rem);
+            font-weight: 800;
+            margin: 15px 0;
+        }
+
+        .clasificacion-hero p {
+            max-width: 600px;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .clasificacion-hero .eyebrow {
+            color: #b9e5bd;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        /* INTRODUCCIÓN */
+        .intro-clasificacion {
+            padding: 75px 0 45px;
+        }
+
+        .intro-clasificacion h2 {
+            color: #183f30;
+            font-family: 'Manrope', sans-serif;
+            font-weight: 800;
+            font-size: 2rem;
+        }
+
+        .intro-clasificacion p {
+            color: #626b65;
+            line-height: 1.8;
+        }
+
+        .imagen-intro {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 18px;
+            display: block;
+        }
+
+        /* CONTENIDO PRINCIPAL */
+        .clasificacion-contenido {
+            padding: 25px 0 80px;
+        }
+
+        .titulo-seccion {
+            color: #183f30;
+            font-family: 'Manrope', sans-serif;
+            font-weight: 800;
+            margin-bottom: 25px;
+        }
+
+        /* ACORDEÓN */
+        .accordion-item {
+            border: 1px solid #e1e9e2 !important;
+            border-radius: 12px !important;
+            overflow: hidden;
+            margin-bottom: 12px;
+        }
+
+        .accordion-button {
+            font-weight: 700;
+            color: #244b38;
+            background: #f3f8f3;
+            padding: 18px;
+        }
+
+        .accordion-button:not(.collapsed) {
+            color: #ffffff;
+            background: #286b4b;
+            box-shadow: none;
+        }
+
+        .accordion-button:focus {
+            box-shadow: none;
+            border-color: #286b4b;
+        }
+
+        .accordion-body {
+            color: #626b65;
+            line-height: 1.8;
+            background: #ffffff;
+        }
+
+        .accordion-body strong {
+            color: #286b4b;
+        }
+
+        /* COLUMNA LATERAL */
+        .recomendacion-card {
+            background: #f1f7f1;
+            border-radius: 18px;
+            padding: 22px;
+            margin-bottom: 25px;
+        }
+
+        .recomendacion-card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+            border-radius: 13px;
+            margin-bottom: 18px;
+        }
+
+        .recomendacion-card h3 {
+            color: #204b35;
+            font-weight: 800;
+            font-size: 1.35rem;
+        }
+
+        .recomendacion-card p {
+            color: #626b65;
+            line-height: 1.7;
+        }
+
+        .dato-card {
+            background: #ffffff;
+            border: 1px solid #e2eae2;
+            border-left: 5px solid #4c9568;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, .05);
+        }
+
+        .dato-card > i {
+            font-size: 2rem;
+            color: #4c9568;
+        }
+
+        .dato-card h3 {
+            color: #204b35;
+            font-size: 1.3rem;
+            font-weight: 800;
+            margin-top: 12px;
+        }
+
+        .dato-card p {
+            color: #626b65;
+            line-height: 1.7;
+            margin-bottom: 0;
+        }
+
+        /* BOTÓN */
+        .boton-acciones {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #286b4b;
+            color: white;
+            padding: 14px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 700;
+            margin-top: 25px;
+            transition: .3s;
+        }
+
+        .boton-acciones:hover {
+            background: #194b34;
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        @media (max-width: 767px) {
+            .clasificacion-hero {
+                min-height: 320px;
+            }
+
+            .intro-clasificacion {
+                padding-top: 50px;
+            }
+
+            .imagen-intro {
+                height: 220px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+
+<header class="header d-flex align-items-center sticky-top" id="header">
+
+    <div class="container-xl d-flex align-items-center justify-content-between">
+
+        <a class="logo d-flex align-items-center" href="index.html">
+
+            <span class="brand-mark">
+                <i class="bi bi-recycle"></i>
+            </span>
+
+            <span class="sitename">
+                Managua <b>Respira</b>
+            </span>
+
+        </a>
+
+        <nav class="navmenu" id="navmenu">
+
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="contaminacion.html">Contaminación</a></li>
+                <li><a href="situacion-2025.html">Situación 2025</a></li>
+                <li><a href="tipos-contaminacion.html">Tipos de contaminación</a></li>
+                <li><a href="reciclaje.html">Reciclaje</a></li>
+                <li><a class="active" href="clasificacion.html">Clasificación de residuos</a></li>
+                <li><a href="soluciones.html">Soluciones</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+
+            <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<main>
+
+    <!-- PORTADA -->
+
+    <section class="clasificacion-hero">
+
+        <div class="container">
+
+            <div class="row align-items-center g-4">
+
+                <div class="col-lg-6">
+
+                    <span class="eyebrow">MANAGUA · 2025</span>
+
+                    <h1>Separar para transformar mejor</h1>
+
+                    <p>
+                        Conocer los residuos que generamos es el primer paso para aprovechar los materiales, reducir la contaminación y cuidar nuestro entorno.
+                    </p>
+
+                </div>
+
+                <div class="col-lg-6">
+
+                    <div class="hero-imagen">
+
+                        <img
+                            src="imagenes/img-46.jpeg"
+                            alt="Iniciativa de reciclaje y aprovechamiento de materiales">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCCIÓN -->
+
+    <section class="intro-clasificacion">
+
+        <div class="container">
+
+            <div class="row align-items-center g-5">
+
+                <div class="col-lg-6">
+
+                    <span class="eyebrow green">CLASIFICACIÓN DE RESIDUOS</span>
+
+                    <h2>
+                        Separar para aprovechar mejor:
+                        <em>entender para actuar.</em>
+                    </h2>
+
+                    <p class="mt-3">
+                        Separar los residuos desde el lugar donde se generan facilita su recolección y permite identificar los materiales que pueden reutilizarse o reciclarse. Esta práctica es importante para disminuir la cantidad de basura que llega a los vertederos.
+                    </p>
+
+                    <p>
+                        Cada residuo necesita un manejo adecuado. Por eso, aprender a reconocer sus diferentes categorías ayuda a reducir la contaminación, aprovechar los recursos y mantener espacios más limpios.
+                    </p>
+
+                </div>
+
+                <div class="col-lg-6">
+
+                    <img
+                        src="imagenes/img-41.jpg"
+                        alt="Separación y aprovechamiento de residuos"
+                        class="imagen-intro">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CLASIFICACIÓN Y RECOMENDACIONES -->
+
+    <section class="clasificacion-contenido">
+
+        <div class="container">
+
+            <div class="row g-5">
+
+                <!-- ACORDEÓN -->
+
+                <div class="col-lg-8">
+
+                    <h2 class="titulo-seccion">
+                        ¿Cómo se clasifican los residuos?
+                    </h2>
+
+                    <p class="mb-4">
+                        Explora cada categoría para conocer los diferentes tipos de residuos, ejemplos cotidianos y recomendaciones básicas para separarlos correctamente.
+                    </p>
+
+                    <div class="accordion" id="acordeonResiduos">
+
+
+                        <!-- ORGÁNICOS -->
+
+                        <div class="accordion-item">
+
+                            <h3 class="accordion-header">
+
+                                <button class="accordion-button" type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#organicos"
+                                    aria-expanded="true">
+
+                                    <i class="bi bi-flower1 me-2"></i>
+                                    Residuos orgánicos
+
+                                </button>
+
+                            </h3>
+
+                            <div id="organicos"
+                                class="accordion-collapse collapse show"
+                                data-bs-parent="#acordeonResiduos">
+
+                                <div class="accordion-body">
+
+                                    Son residuos de origen vegetal o animal que pueden descomponerse naturalmente mediante procesos biológicos.
+
+                                    <p class="mt-2">
+                                        <strong>Ejemplos:</strong>
+                                        cáscaras de frutas, restos de verduras, hojas secas, residuos de jardín y restos de alimentos.
+                                    </p>
+
+                                    <strong>Recomendación:</strong>
+                                    cuando exista la posibilidad, estos materiales pueden aprovecharse mediante el compostaje para producir abono orgánico que contribuya al cuidado de las plantas y los suelos.
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- PAPEL Y CARTÓN -->
+
+                        <div class="accordion-item">
+
+                            <h3 class="accordion-header">
+
+                                <button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#papel">
+
+                                    <i class="bi bi-file-earmark-text me-2"></i>
+                                    Papel y cartón
+
+                                </button>
+
+                            </h3>
+
+                            <div id="papel"
+                                class="accordion-collapse collapse"
+                                data-bs-parent="#acordeonResiduos">
+
+                                <div class="accordion-body">
+
+                                    Son materiales que pueden recuperarse y reciclarse para fabricar nuevos productos, siempre que se encuentren limpios y en condiciones adecuadas.
+
+                                    <p class="mt-2">
+                                        <strong>Ejemplos:</strong>
+                                        periódicos, hojas de papel, revistas, cajas de cartón, cuadernos y empaques de papel.
+                                    </p>
+
+                                    <strong>Recomendación:</strong>
+                                    mantenerlos secos y separados de residuos húmedos o restos de comida que puedan contaminarlos. También es recomendable doblar las cajas para facilitar su almacenamiento.
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- PLÁSTICOS -->
+
+                        <div class="accordion-item">
+
+                            <h3 class="accordion-header">
+
+                                <button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#plasticos">
+
+                                    <i class="bi bi-recycle me-2"></i>
+                                    Plásticos
+
+                                </button>
+
+                            </h3>
+
+                            <div id="plasticos"
+                                class="accordion-collapse collapse"
+                                data-bs-parent="#acordeonResiduos">
+
+                                <div class="accordion-body">
+
+                                    Son materiales utilizados en envases, empaques y diferentes productos de uso cotidiano. Algunos tipos de plástico pueden recuperarse y transformarse en nuevos materiales.
+
+                                    <p class="mt-2">
+                                        <strong>Ejemplos:</strong>
+                                        botellas de bebidas, recipientes, envases de productos de limpieza y algunos empaques.
+                                    </p>
+
+                                    <strong>Recomendación:</strong>
+                                    vaciar los envases, retirar los restos de contenido y consultar qué tipos de plástico recibe el centro de acopio antes de entregarlos. Es importante evitar su acumulación y reducir el uso de plásticos desechables.
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- VIDRIO Y METALES -->
+
+                        <div class="accordion-item">
+
+                            <h3 class="accordion-header">
+
+                                <button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#vidrio">
+
+                                    <i class="bi bi-cup-straw me-2"></i>
+                                    Vidrio y metales
+
+                                </button>
+
+                            </h3>
+
+                            <div id="vidrio"
+                                class="accordion-collapse collapse"
+                                data-bs-parent="#acordeonResiduos">
+
+                                <div class="accordion-body">
+
+                                    Incluyen materiales que pueden recuperarse para su aprovechamiento y transformación. Su separación facilita el reciclaje y disminuye la cantidad de residuos que se desechan.
+
+                                    <p class="mt-2">
+                                        <strong>Ejemplos:</strong>
+                                        frascos de vidrio, botellas, latas de bebidas y envases metálicos.
+                                    </p>
+
+                                    <strong>Recomendación:</strong>
+                                    separar estos materiales y consultar cuáles recibe el centro de acopio. El vidrio debe manipularse con cuidado para evitar accidentes y, si está roto, debe entregarse debidamente protegido.
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- ESPECIALES -->
+
+                        <div class="accordion-item">
+
+                            <h3 class="accordion-header">
+
+                                <button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#especiales">
+
+                                    <i class="bi bi-exclamation-triangle me-2"></i>
+                                    Residuos especiales
+
+                                </button>
+
+                            </h3>
+
+                            <div id="especiales"
+                                class="accordion-collapse collapse"
+                                data-bs-parent="#acordeonResiduos">
+
+                                <div class="accordion-body">
+
+                                    Son residuos que necesitan una recolección, manipulación o tratamiento diferente al de la basura común debido a sus características o posibles riesgos para la salud y el ambiente.
+
+                                    <p class="mt-2">
+                                        <strong>Ejemplos:</strong>
+                                        pilas, baterías, aparatos electrónicos, medicamentos vencidos y determinados productos químicos.
+                                    </p>
+
+                                    <strong>Recomendación:</strong>
+                                    no mezclarlos con los residuos comunes ni arrojarlos a desagües o espacios abiertos. Es importante buscar puntos de recepción adecuados o seguir las indicaciones de las autoridades correspondientes.
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+
+                    <a href="soluciones.html" class="boton-acciones">
+
+                        Conocer acciones
+                        <i class="bi bi-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+
+                <!-- COLUMNA DERECHA -->
+
+                <div class="col-lg-4">
+
+                    <aside class="recomendacion-card">
+
+                        <img
+                            src="imagenes/img-45.jpeg"
+                            alt="Recomendaciones para separar residuos">
+
+                        <h3>Recomendaciones para separar</h3>
+
+                        <p>
+                            Separar los materiales desde casa, mantenerlos limpios y en buenas condiciones, y conocer los puntos de recepción disponibles ayuda a mejorar su aprovechamiento y facilita los procesos de reciclaje.
+                        </p>
+
+                        <a href="soluciones.html" class="boton-acciones">
+
+                            Ver soluciones
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+
+                    </aside>
+
+
+                    <aside class="dato-card">
+
+                        <i class="bi bi-lightbulb"></i>
+
+                        <h3>Dato importante</h3>
+
+                        <p>
+                            No todos los residuos pueden depositarse en el mismo recipiente. Separarlos correctamente evita que materiales aprovechables se contaminen y ayuda a que los residuos especiales reciban un tratamiento adecuado.
+                        </p>
+
+                    </aside>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- ==========================
+     PIE DE PÁGINA ORIGINAL
+========================== -->
+
+<footer class="footer-principal">
+
+    <div class="container">
+
+        <div class="row gy-4">
+
+            <div class="col-lg-5 col-md-12">
+
+                <a href="index.html" class="footer-logo">
+
+                    <i class="bi bi-recycle"></i>
+
+                    Managua <span>Respira</span>
+
+                </a>
+
+                <p class="footer-descripcion">
+                    Proyecto académico de sensibilización
+                    ambiental sobre contaminación y reciclaje
+                    en Managua, con enfoque en el año 2025.
+                </p>
+
+            </div>
+
+
+            <div class="col-lg-3 col-md-6">
+
+                <h4>Explora</h4>
+
+                <ul class="footer-enlaces">
+
+                    <li><a href="index.html">Inicio</a></li>
+
+                    <li><a href="contaminacion.html">Contaminación</a></li>
+
+                    <li><a href="situacion-2025.html">Situación 2025</a></li>
+
+                    <li><a href="tipos-contaminacion.html">Tipos de contaminación</a></li>
+
+                    <li><a href="reciclaje.html">Reciclaje</a></li>
+
+                    <li><a href="clasificacion.html">Clasificación</a></li>
+
+                    <li><a href="soluciones.html">Soluciones</a></li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="col-lg-4 col-md-6">
+
+                <h4>Información</h4>
+
+                <p class="footer-texto">
+
+                    <i class="bi bi-geo-alt"></i>
+                    Managua, Nicaragua
+
+                </p>
+
+                <p class="footer-texto">
+
+                    <i class="bi bi-recycle"></i>
+                    Educación y conciencia ambiental
+
+                </p>
+
+                <p class="footer-texto">
+
+                    <a href="contacto.html">
+                        Conoce nuestro proyecto
+                    </a>
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-final">
+
+            <p>
+                © 2025 Managua Respira |
+                Proyecto educativo ambiental
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- SCRIPTS -->
+
+<script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

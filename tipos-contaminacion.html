@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+  <title>Tipos de contaminación | Managua Respira</title>
+
+  <meta name="description" content="Conoce los diferentes tipos de contaminación, sus causas y sus efectos ambientales en Managua."/>
+
+  <link href="imagenes/favicon.png" rel="icon"/>
+
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+
+  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet"/>
+  <link href="css/main.css" rel="stylesheet"/>
+  <link href="css/style.css" rel="stylesheet"/>
+
+  <style>
+    :root {
+      --verde-oscuro: #123D32;
+      --verde-principal: #246B50;
+      --verde-claro: #A8D5B5;
+      --verde-suave: #EFF7F0;
+      --texto: #35463D;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--texto);
+      background: #fff;
+    }
+
+    /* PORTADA CON DEGRADADO */
+
+    .tipos-hero {
+      min-height: 430px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background: var(--verde-oscuro);
+      color: white;
+    }
+
+    .tipos-hero img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .tipos-hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        90deg,
+        rgba(10, 42, 32, .94),
+        rgba(18, 61, 50, .76),
+        rgba(18, 61, 50, .12)
+      );
+      z-index: 1;
+    }
+
+    .hero-contenido {
+      position: relative;
+      z-index: 2;
+      padding: 85px 0;
+      max-width: 720px;
+    }
+
+    .hero-contenido .etiqueta {
+      color: var(--verde-claro);
+      font-weight: 700;
+      letter-spacing: 3px;
+      font-size: 13px;
+    }
+
+    .hero-contenido h1 {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      font-size: clamp(2.2rem, 5vw, 3.8rem);
+      margin: 18px 0;
+      color: white;
+    }
+
+    .hero-contenido p {
+      font-size: 17px;
+      line-height: 1.8;
+      color: #edf5ef;
+    }
+
+    .hero-ruta {
+      margin-top: 25px;
+      font-size: 14px;
+    }
+
+    .hero-ruta a {
+      color: var(--verde-claro);
+      text-decoration: none;
+    }
+
+    /* SECCIONES */
+
+    .tipos-seccion {
+      padding: 75px 0;
+    }
+
+    .subtitulo {
+      color: var(--verde-principal);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .titulo-principal {
+      font-family: 'Manrope', sans-serif;
+      color: var(--verde-oscuro);
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      font-weight: 800;
+      margin: 12px 0 20px;
+    }
+
+    .texto-intro {
+      font-size: 16px;
+      line-height: 1.9;
+      max-width: 850px;
+    }
+
+    /* ACORDEÓN */
+
+    .factores-box {
+      background: var(--verde-suave);
+      padding: 30px;
+      border-radius: 18px;
+      border-left: 5px solid var(--verde-principal);
+      margin-top: 35px;
+    }
+
+    .factores-box h3 {
+      color: var(--verde-oscuro);
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+
+    .factor-item {
+      background: white;
+      border-radius: 12px;
+      margin-bottom: 12px;
+      overflow: hidden;
+      border: 1px solid #e0ebe1;
+    }
+
+    .factor-item summary {
+      padding: 18px;
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--verde-oscuro);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .factor-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .factor-item summary::after {
+      content: "+";
+      margin-left: auto;
+      font-size: 22px;
+      color: var(--verde-principal);
+    }
+
+    .factor-item[open] summary::after {
+      content: "−";
+    }
+
+    .factor-item summary i {
+      font-size: 21px;
+      color: var(--verde-principal);
+    }
+
+    .factor-texto {
+      padding: 0 20px 20px 50px;
+      line-height: 1.8;
+    }
+
+    /* TARJETAS DE CONTAMINACIÓN */
+
+    .bloque-tipo {
+      margin-top: 75px;
+    }
+
+    .bloque-tipo h2 {
+      color: var(--verde-oscuro);
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      margin-bottom: 30px;
+    }
+
+    .tipo-card {
+      height: 100%;
+      border-radius: 18px;
+      overflow: hidden;
+      background: white;
+      border: 1px solid #e7eee8;
+      box-shadow: 0 8px 25px rgba(18, 61, 50, .07);
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+
+    .tipo-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 15px 35px rgba(18, 61, 50, .13);
+    }
+
+    .tipo-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .tipo-card-contenido {
+      padding: 25px;
+    }
+
+    .tipo-card h3 {
+      color: var(--verde-oscuro);
+      font-weight: 800;
+      font-size: 21px;
+      margin-bottom: 14px;
+    }
+
+    .tipo-card p {
+      line-height: 1.8;
+      margin-bottom: 0;
+    }
+
+    .tipo-numero {
+      color: var(--verde-principal);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    /* MENSAJE FINAL */
+
+    .mensaje-ambiental {
+      background: var(--verde-oscuro);
+      color: white;
+      padding: 40px;
+      border-radius: 20px;
+      margin-top: 75px;
+      text-align: center;
+    }
+
+    .mensaje-ambiental i {
+      font-size: 38px;
+      color: var(--verde-claro);
+    }
+
+    .mensaje-ambiental h3 {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      margin: 15px 0;
+      color: white;
+    }
+
+    .mensaje-ambiental p {
+      color: #e5f1e8;
+      line-height: 1.8;
+      max-width: 750px;
+      margin: auto;
+    }
+
+    @media (max-width: 768px) {
+      .tipos-hero {
+        min-height: 390px;
+      }
+
+      .hero-contenido {
+        padding: 65px 15px;
+      }
+
+      .tipos-seccion {
+        padding: 50px 0;
+      }
+
+      .tipo-card img {
+        height: 220px;
+      }
+
+      .factores-box {
+        padding: 20px;
+      }
+
+      .mensaje-ambiental {
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ENCABEZADO ORIGINAL ACTIVE 1 -->
+
+<header class="header d-flex align-items-center sticky-top" id="header">
+  <div class="container-xl d-flex align-items-center justify-content-between">
+
+    <a class="logo d-flex align-items-center" href="index.html">
+      <span class="brand-mark">
+        <i class="bi bi-recycle"></i>
+      </span>
+
+      <span class="sitename">
+        Managua <b>Respira</b>
+      </span>
+    </a>
+
+    <nav class="navmenu" id="navmenu">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="contaminacion.html">Contaminación</a></li>
+        <li><a href="situacion-2025.html">Situación 2025</a></li>
+        <li><a class="active" href="tipos-contaminacion.html">Tipos de contaminación</a></li>
+        <li><a href="reciclaje.html">Reciclaje</a></li>
+        <li><a href="clasificacion.html">Clasificación de residuos</a></li>
+        <li><a href="soluciones.html">Soluciones</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+
+      <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+    </nav>
+
+  </div>
+</header>
+
+
+<main>
+
+<!-- PORTADA -->
+
+<section class="tipos-hero">
+
+  <img src="imagenes/img-32.jpg"
+       alt="Entorno natural y contaminación">
+
+  <div class="container">
+    <div class="hero-contenido">
+
+      <span class="etiqueta">MANAGUA · 2025</span>
+
+      <h1>¿Qué formas de contaminación nos rodean?</h1>
+
+      <p>
+        Descubre los diferentes tipos de contaminación,
+        sus características y cómo afectan nuestro entorno.
+      </p>
+
+      <div class="hero-ruta">
+        <a href="index.html">Inicio</a>
+        <i class="bi bi-chevron-right"></i>
+        Tipos de contaminación
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+
+<!-- INTRODUCCIÓN Y FACTORES -->
+
+<section class="tipos-seccion">
+
+  <div class="container">
+
+    <div class="text-center mb-5">
+
+      <span class="subtitulo">INFORMACIÓN AMBIENTAL</span>
+
+      <h2 class="titulo-principal">
+        ¿Qué formas de contaminación nos rodean?
+        <br>
+        <em>Entender para actuar.</em>
+      </h2>
+
+      <p class="texto-intro mx-auto">
+        La contaminación puede presentarse de distintas maneras
+        y afectar los recursos naturales que necesitamos para vivir.
+        Conocer sus causas permite comprender mejor los problemas
+        ambientales y la importancia de proteger nuestro entorno.
+        En las ciudades, actividades como el transporte, el comercio,
+        la industria y el manejo inadecuado de los residuos pueden
+        contribuir al deterioro de la calidad del agua, el aire y el suelo.
+      </p>
+
+    </div>
+
+
+    <!-- ACORDEÓN -->
+
+    <div class="factores-box">
+
+      <h3>
+        <i class="bi bi-exclamation-circle"></i>
+        Factores contaminantes
+      </h3>
+
+      <details class="factor-item">
+        <summary>
+          <i class="bi bi-trash"></i>
+          Residuos sólidos
+        </summary>
+
+        <div class="factor-texto">
+          Los residuos sólidos son materiales que se desechan después
+          de ser utilizados, como envases, bolsas, restos de alimentos,
+          papel y otros objetos. Cuando no se recolectan ni se disponen
+          correctamente, pueden acumularse en calles, terrenos baldíos,
+          cauces y espacios públicos.
+
+          <br><br>
+
+          Esta acumulación afecta el paisaje, genera malos olores,
+          atrae insectos y roedores y puede obstruir los sistemas
+          de drenaje, aumentando el riesgo de inundaciones durante
+          las lluvias. Además, algunos residuos tardan muchos años
+          en degradarse y pueden liberar sustancias perjudiciales
+          para el ambiente.
+
+          <br><br>
+
+          <strong>¿Cómo prevenirlo?</strong>
+          Separar los residuos desde casa, reutilizar materiales,
+          reciclar cuando sea posible y depositar la basura en los
+          lugares establecidos ayuda a disminuir este problema.
+        </div>
+      </details>
+
+      <details class="factor-item">
+        <summary>
+          <i class="bi bi-droplet"></i>
+          Contaminación del agua
+        </summary>
+
+        <div class="factor-texto">
+          Se produce cuando sustancias o desechos alteran las
+          características naturales del agua de ríos, lagos,
+          lagunas y aguas subterráneas. Entre sus principales causas
+          se encuentran las aguas residuales sin tratamiento,
+          los desechos domésticos, los aceites, los productos químicos
+          y la basura que llega a los cuerpos de agua.
+
+          <br><br>
+
+          La presencia de estos contaminantes puede afectar a los
+          organismos acuáticos, deteriorar los ecosistemas y reducir
+          la disponibilidad de agua apta para diferentes usos.
+          También puede representar riesgos para las personas cuando
+          el agua contaminada entra en contacto con ellas o se consume
+          sin el tratamiento adecuado.
+
+          <br><br>
+
+          <strong>¿Cómo prevenirlo?</strong>
+          Evitar arrojar basura, aceites y productos químicos en
+          desagües o cauces, utilizar responsablemente los productos
+          de limpieza y promover el tratamiento adecuado de las
+          aguas residuales.
+        </div>
+      </details>
+
+      <details class="factor-item">
+        <summary>
+          <i class="bi bi-cloud-haze"></i>
+          Contaminación del aire
+        </summary>
+
+        <div class="factor-texto">
+          La contaminación del aire ocurre cuando gases, partículas
+          y otras sustancias se acumulan en la atmósfera en
+          concentraciones que pueden perjudicar la salud y el ambiente.
+          Entre sus fuentes se encuentran las emisiones de vehículos,
+          la quema de basura, los incendios, el polvo y determinadas
+          actividades industriales.
+
+          <br><br>
+
+          La exposición a un aire contaminado puede provocar irritación
+          en los ojos y las vías respiratorias, agravar enfermedades
+          respiratorias y afectar especialmente a niños, adultos mayores
+          y personas con problemas de salud. También puede contribuir
+          al deterioro de los ecosistemas y a otros problemas ambientales.
+
+          <br><br>
+
+          <strong>¿Cómo prevenirlo?</strong>
+          Evitar la quema de residuos, mantener los vehículos en buenas
+          condiciones, utilizar medios de transporte compartidos cuando
+          sea posible y proteger las áreas verdes.
+        </div>
+      </details>
+
+      <details class="factor-item">
+        <summary>
+          <i class="bi bi-moisture"></i>
+          Sustancias químicas
+        </summary>
+
+        <div class="factor-texto">
+          Las sustancias químicas están presentes en diferentes
+          actividades domésticas, agrícolas e industriales.
+          Algunos productos, como pesticidas, fertilizantes,
+          solventes, detergentes y aceites, pueden convertirse
+          en contaminantes cuando se utilizan o eliminan de manera
+          inadecuada.
+
+          <br><br>
+
+          Estas sustancias pueden filtrarse en el suelo, llegar
+          a las aguas superficiales o subterráneas y afectar a los
+          seres vivos. Dependiendo de su composición y concentración,
+          algunas pueden permanecer durante largos períodos en el
+          ambiente y alterar el equilibrio de los ecosistemas.
+
+          <br><br>
+
+          <strong>¿Cómo prevenirlo?</strong>
+          Utilizar estos productos siguiendo sus indicaciones,
+          evitar verterlos en desagües o terrenos y llevar los
+          residuos peligrosos a puntos de recolección adecuados.
+        </div>
+      </details>
+
+    </div>
+
+
+    <!-- TIPOS DE CONTAMINACIÓN DEL AGUA -->
+
+    <div class="bloque-tipo">
+
+      <span class="subtitulo">PRIMERA CATEGORÍA</span>
+
+      <h2>
+        Tipos de contaminación del agua
+      </h2>
+
+      <div class="row g-4">
+
+        <!-- IMAGEN 33 -->
+
+        <div class="col-lg-6">
+
+          <article class="tipo-card">
+
+            <img src="imagenes/img-33.jpg"
+                 alt="Contaminación difusa del agua">
+
+            <div class="tipo-card-contenido">
+
+              <span class="tipo-numero">01 · CONTAMINACIÓN DEL AGUA</span>
+
+              <h3>Contaminación difusa</h3>
+
+              <p>
+                Se origina cuando los contaminantes llegan al agua
+                desde diferentes lugares y no desde una única fuente
+                identificable. Generalmente, son transportados por
+                la lluvia y la escorrentía superficial.
+
+                Entre sus principales causas se encuentran el uso
+                de fertilizantes y pesticidas en actividades agrícolas,
+                los residuos presentes en las calles, los sedimentos
+                y los desechos arrastrados desde terrenos y zonas urbanas.
+
+                Este tipo de contaminación puede afectar ríos, lagos
+                y otras fuentes de agua, favoreciendo la proliferación
+                de algas, alterando los ecosistemas acuáticos y
+                perjudicando la calidad del recurso hídrico.
+
+                Para reducirla es importante manejar adecuadamente
+                los residuos, controlar el uso de productos agrícolas
+                y evitar que la basura llegue a los cauces.
+              </p>
+
+            </div>
+
+          </article>
+
+        </div>
+
+
+        <!-- IMAGEN 34 -->
+
+        <div class="col-lg-6">
+
+          <article class="tipo-card">
+
+            <img src="imagenes/img-34.jpg"
+                 alt="Contaminación emergente del agua">
+
+            <div class="tipo-card-contenido">
+
+              <span class="tipo-numero">02 · CONTAMINACIÓN DEL AGUA</span>
+
+              <h3>Contaminación emergente</h3>
+
+              <p>
+                Se relaciona con la presencia de sustancias que
+                anteriormente no eran consideradas contaminantes
+                habituales o cuya detección y estudio ambiental
+                ha adquirido mayor importancia.
+
+                Entre los ejemplos se encuentran restos de
+                medicamentos, productos de cuidado personal,
+                detergentes, microplásticos y ciertos compuestos
+                utilizados en actividades domésticas e industriales.
+
+                Estas sustancias pueden llegar al agua mediante
+                las aguas residuales y, en algunos casos, no son
+                eliminadas completamente por los tratamientos
+                convencionales.
+
+                Su presencia puede generar efectos sobre los
+                organismos acuáticos y alterar el equilibrio
+                de los ecosistemas. Por ello, es importante
+                mejorar el tratamiento de las aguas residuales
+                y evitar desechar medicamentos y productos
+                químicos por los desagües.
+              </p>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- CONTAMINACIÓN QUÍMICA -->
+
+    <div class="bloque-tipo">
+
+      <span class="subtitulo">SEGUNDA CATEGORÍA</span>
+
+      <h2>
+        Contaminación química
+      </h2>
+
+      <div class="row g-4">
+
+        <!-- IMAGEN 35 -->
+
+        <div class="col-lg-6">
+
+          <article class="tipo-card">
+
+            <img src="imagenes/img-35.png"
+                 alt="Contaminación química por productos tóxicos">
+
+            <div class="tipo-card-contenido">
+
+              <span class="tipo-numero">03 · CONTAMINACIÓN QUÍMICA</span>
+
+              <h3>Uso de pesticidas y fertilizantes</h3>
+
+              <p>
+                Los pesticidas y fertilizantes son productos
+                utilizados principalmente en actividades agrícolas
+                para controlar plagas y favorecer el crecimiento
+                de los cultivos. Sin embargo, su aplicación
+                excesiva o inadecuada puede provocar contaminación.
+
+                Cuando llueve, parte de estos productos puede
+                desplazarse hacia ríos, lagunas y otras fuentes
+                de agua. También pueden filtrarse en el suelo
+                y alcanzar aguas subterráneas.
+
+                Algunos de sus componentes pueden afectar a los
+                organismos acuáticos, alterar la calidad del agua
+                y perjudicar la biodiversidad. Además, el uso
+                inadecuado de estas sustancias puede representar
+                riesgos para las personas y los animales.
+
+                Para prevenir estos efectos es necesario respetar
+                las dosis recomendadas, evitar aplicaciones
+                innecesarias y manejar correctamente los envases
+                y residuos de estos productos.
+              </p>
+
+            </div>
+
+          </article>
+
+        </div>
+
+
+        <!-- IMAGEN 36 -->
+
+        <div class="col-lg-6">
+
+          <article class="tipo-card">
+
+            <img src="imagenes/img-36.png"
+                 alt="Contaminación química por residuos industriales">
+
+            <div class="tipo-card-contenido">
+
+              <span class="tipo-numero">04 · CONTAMINACIÓN QUÍMICA</span>
+
+              <h3>Desechos industriales y metales pesados</h3>
+
+              <p>
+                Algunas actividades industriales generan residuos
+                que contienen sustancias químicas y metales pesados,
+                como plomo, mercurio y cadmio. Cuando estos materiales
+                no reciben un tratamiento adecuado, pueden llegar
+                al suelo y a los cuerpos de agua.
+
+                Estos contaminantes son especialmente preocupantes
+                porque algunos pueden permanecer durante largos
+                períodos en el ambiente y acumularse en los
+                organismos vivos.
+
+                Su presencia puede afectar el desarrollo y la
+                supervivencia de distintas especies, alterar
+                las cadenas alimentarias y representar riesgos
+                para la salud humana cuando existe exposición
+                a concentraciones perjudiciales.
+
+                Para disminuir este problema es fundamental
+                controlar las descargas industriales, tratar
+                correctamente los residuos y cumplir las
+                medidas de protección ambiental.
+              </p>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- MENSAJE FINAL -->
+
+    <div class="mensaje-ambiental">
+
+      <i class="bi bi-globe-americas"></i>
+
+      <h3>Comprender para proteger nuestro entorno</h3>
+
+      <p>
+        Conocer los diferentes tipos de contaminación es un primer
+        paso para desarrollar una mayor conciencia ambiental.
+        Los residuos mal gestionados, las emisiones y las sustancias
+        contaminantes pueden afectar los recursos naturales y la
+        calidad de vida de las personas. Por eso, adoptar hábitos
+        responsables, cuidar el agua, reducir los desechos y evitar
+        la contaminación contribuye a construir una Managua más limpia
+        y saludable.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+
+<!-- PIE DE PÁGINA ORIGINAL -->
+
+<footer class="footer-principal">
+
+  <div class="container">
+
+    <div class="row gy-4">
+
+      <!-- IDENTIDAD -->
+
+      <div class="col-lg-5 col-md-12">
+
+        <a href="index.html" class="footer-logo">
+          <i class="bi bi-recycle"></i>
+          Managua <span>Respira</span>
+        </a>
+
+        <p class="footer-descripcion">
+          Proyecto académico de sensibilización
+          ambiental sobre contaminación y reciclaje
+          en Managua, con enfoque en el año 2025.
+        </p>
+
+      </div>
+
+
+      <!-- NAVEGACIÓN -->
+
+      <div class="col-lg-3 col-md-6">
+
+        <h4>Explora</h4>
+
+        <ul class="footer-enlaces">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="contaminacion.html">Contaminación</a></li>
+          <li><a href="situacion-2025.html">Situación 2025</a></li>
+          <li><a href="tipos-contaminacion.html">Tipos de contaminación</a></li>
+          <li><a href="reciclaje.html">Reciclaje</a></li>
+          <li><a href="clasificacion.html">Clasificación</a></li>
+          <li><a href="soluciones.html">Soluciones</a></li>
+        </ul>
+
+      </div>
+
+
+      <!-- CONTACTO -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <h4>Información</h4>
+
+        <p class="footer-texto">
+          <i class="bi bi-geo-alt"></i>
+          Managua, Nicaragua
+        </p>
+
+        <p class="footer-texto">
+          <i class="bi bi-recycle"></i>
+          Educación y conciencia ambiental
+        </p>
+
+        <p class="footer-texto">
+          <a href="contacto.html">
+            Conoce nuestro proyecto
+          </a>
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <div class="footer-final">
+
+      <p>
+        © 2025 Managua Respira |
+        Proyecto educativo ambiental
+      </p>
+
+    </div>
+
+  </div>
+
+</footer>
+
+
+<!-- SCRIPTS ORIGINALES -->
+
+<script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

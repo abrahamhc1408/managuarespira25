@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Soluciones ambientales | Managua Respira</title>
+
+    <meta name="description"
+        content="Pequeñas acciones y soluciones ambientales para construir una Managua más limpia y sostenible.">
+
+    <link rel="icon" href="imagenes/favicon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="css/main.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+
+    <style>
+
+/* ==================================
+   PORTADA DE SOLUCIONES
+================================== */
+
+.soluciones-hero {
+    position: relative;
+    min-height: 440px;
+    display: flex;
+    align-items: center;
+    padding: 55px 0;
+    background: linear-gradient(120deg, #0a3023, #286b4b);
+    color: white;
+}
+
+.soluciones-hero h1,
+.soluciones-hero p,
+.soluciones-hero .eyebrow,
+.soluciones-hero .crumb {
+    color: white !important;
+}
+
+.soluciones-hero h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(2.3rem, 5vw, 3.8rem);
+    font-weight: 800;
+    line-height: 1.15;
+    margin: 18px 0;
+}
+
+.soluciones-hero p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    max-width: 540px;
+}
+
+.soluciones-hero .eyebrow {
+    color: #b9e5bd !important;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.soluciones-hero .crumb {
+    margin-top: 25px;
+    font-size: 0.9rem;
+}
+
+.soluciones-hero .crumb a {
+    color: #b9e5bd;
+    text-decoration: none;
+}
+
+/* IMAGEN DE PORTADA */
+
+.soluciones-portada-img {
+    position: relative;
+    height: 350px;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.soluciones-portada-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* DEGRADADO DE LA IMAGEN */
+
+.soluciones-portada-img::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(10, 48, 35, 0.75),
+        rgba(10, 48, 35, 0.25),
+        transparent
+    );
+}
+
+/* ==================================
+   CONTENIDO DE SOLUCIONES
+================================== */
+
+.soluciones-contenido {
+    padding: 75px 0;
+    background: #ffffff;
+}
+
+.soluciones-intro {
+    max-width: 850px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.soluciones-intro h2 {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 800;
+    color: #164b35;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    margin-bottom: 15px;
+}
+
+.soluciones-intro p {
+    color: #555;
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+/* BLOQUES DE INFORMACIÓN */
+
+.solucion-bloque {
+    margin-bottom: 65px;
+}
+
+.solucion-bloque h3 {
+    color: #164b35;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 800;
+    font-size: 1.8rem;
+    margin-bottom: 18px;
+}
+
+.solucion-bloque p {
+    color: #555;
+    font-size: 1.02rem;
+    line-height: 1.9;
+}
+
+/* IMÁGENES DEL CONTENIDO */
+
+.solucion-imagen {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 16px;
+    margin: 25px 0;
+}
+
+.solucion-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.solucion-imagen:hover img {
+    transform: scale(1.04);
+}
+
+/* MENSAJE DESTACADO */
+
+.soluciones-mensaje {
+    background: #edf6ef;
+    border-left: 5px solid #286b4b;
+    padding: 22px 25px;
+    border-radius: 8px;
+    margin: 25px 0;
+}
+
+.soluciones-mensaje p {
+    margin: 0;
+    color: #28523c;
+}
+
+/* ==================================
+   PIE DE PÁGINA
+================================== */
+
+.footer-principal {
+    background: #102c21;
+    color: white;
+    padding: 55px 0 20px;
+}
+
+.footer-principal h4 {
+    color: white;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.footer-logo {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 800;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 18px;
+}
+
+.footer-logo span {
+    color: #9bd6a5;
+}
+
+.footer-descripcion,
+.footer-texto {
+    color: #d6e5dc;
+    line-height: 1.8;
+}
+
+.footer-enlaces {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-enlaces li {
+    margin-bottom: 10px;
+}
+
+.footer-enlaces a,
+.footer-texto a {
+    color: #d6e5dc;
+    text-decoration: none;
+}
+
+.footer-enlaces a:hover,
+.footer-texto a:hover {
+    color: #9bd6a5;
+}
+
+.footer-final {
+    border-top: 1px solid rgba(255,255,255,0.18);
+    text-align: center;
+    margin-top: 35px;
+    padding-top: 20px;
+}
+
+.footer-final p {
+    color: #d6e5dc;
+    margin: 0;
+}
+
+/* ==================================
+   DISEÑO RESPONSIVE
+================================== */
+
+@media (max-width: 767px) {
+
+    .soluciones-hero {
+        padding: 50px 0;
+    }
+
+    .soluciones-portada-img {
+        height: 240px;
+    }
+
+    .soluciones-contenido {
+        padding: 50px 0;
+    }
+
+    .solucion-imagen {
+        height: 230px;
+    }
+
+    .solucion-bloque h3 {
+        font-size: 1.5rem;
+    }
+}
+
+    </style>
+
+</head>
+
+<body>
+
+<!-- ==================================
+     MENÚ DE NAVEGACIÓN
+================================== -->
+
+<header class="header d-flex align-items-center sticky-top" id="header">
+
+    <div class="container-xl d-flex align-items-center justify-content-between">
+
+        <a class="logo d-flex align-items-center" href="index.html">
+
+            <span class="brand-mark">
+                <i class="bi bi-recycle"></i>
+            </span>
+
+            <span class="sitename">
+                Managua <b>Respira</b>
+            </span>
+
+        </a>
+
+        <nav class="navmenu" id="navmenu">
+
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="contaminacion.html">Contaminación</a></li>
+                <li><a href="situacion-2025.html">Situación 2025</a></li>
+                <li><a href="tipos-contaminacion.html">Tipos de contaminación</a></li>
+                <li><a href="reciclaje.html">Reciclaje</a></li>
+                <li><a href="clasificacion.html">Clasificación de residuos</a></li>
+                <li><a class="active" href="soluciones.html">Soluciones</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+
+            <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<main>
+
+<!-- ==================================
+     PORTADA PRINCIPAL
+================================== -->
+
+<section class="soluciones-hero">
+
+    <div class="container">
+
+        <div class="row align-items-center g-4">
+
+            <div class="col-lg-6">
+
+                <span class="eyebrow">
+                    MANAGUA · 2025
+                </span>
+
+                <h1>
+                    Pequeñas acciones, cambios colectivos
+                </h1>
+
+                <p>
+                    Ideas prácticas para hogares, centros educativos,
+                    comercios y comunidades de Managua. Descubre cómo
+                    nuestras decisiones diarias pueden contribuir
+                    a proteger el medio ambiente.
+                </p>
+
+                <div class="crumb">
+
+                    <a href="index.html">Inicio</a>
+
+                    <i class="bi bi-chevron-right"></i>
+
+                    Soluciones
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-6">
+
+                <div class="soluciones-portada-img">
+
+                    <img src="imagenes/img-47.jpg"
+                        alt="Acciones colectivas para cuidar el medio ambiente">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================
+     CONTENIDO PRINCIPAL
+================================== -->
+
+<section class="soluciones-contenido">
+
+    <div class="container">
+
+        <!-- INTRODUCCIÓN -->
+
+        <div class="soluciones-intro">
+
+            <span class="eyebrow green">
+                INFORMACIÓN AMBIENTAL
+            </span>
+
+            <h2>
+                Nicaragua sostenible: pequeñas acciones, grandes cambios
+            </h2>
+
+            <p>
+                El cuidado del medio ambiente comienza con decisiones
+                cotidianas. Reducir los residuos, reutilizar materiales
+                y participar en actividades comunitarias son acciones
+                que contribuyen a construir espacios más limpios.
+
+                En Managua, donde el crecimiento urbano y las actividades
+                diarias generan diferentes desafíos ambientales, es
+                importante fomentar hábitos responsables que ayuden
+                a disminuir la contaminación y proteger los recursos
+                naturales. La participación de las familias, instituciones
+                educativas, comercios y comunidades permite impulsar
+                soluciones que beneficien a todos.
+            </p>
+
+        </div>
+
+
+        <!-- PRIMER BLOQUE: IMAGEN 42 -->
+
+        <div class="solucion-bloque">
+
+            <div class="row align-items-center g-4">
+
+                <div class="col-lg-12">
+
+                    <div class="solucion-imagen">
+
+                        <img src="imagenes/img-42.png"
+                            alt="Acciones para promover un entorno sostenible">
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>
+                        Hábitos sostenibles para una ciudad más limpia
+                    </h3>
+
+                    <p>
+                        La sostenibilidad se construye mediante pequeñas
+                        acciones que, al practicarse de manera constante,
+                        pueden generar cambios positivos en las comunidades.
+                        Separar los residuos, reducir el uso de plásticos
+                        y aprovechar los materiales son ejemplos de
+                        prácticas que podemos incorporar en nuestra vida diaria.
+
+                        <br><br>
+
+                        Una de las principales soluciones consiste en
+                        aplicar las tres acciones conocidas como reducir,
+                        reutilizar y reciclar. Reducir significa consumir
+                        únicamente lo necesario y evitar productos
+                        desechables. Reutilizar consiste en dar una nueva
+                        utilidad a objetos que todavía pueden aprovecharse,
+                        mientras que reciclar permite transformar ciertos
+                        materiales para fabricar nuevos productos.
+
+                        <br><br>
+
+                        También es importante ahorrar agua y energía,
+                        utilizar responsablemente los recursos y evitar
+                        el desperdicio de alimentos. En los hogares,
+                        estas prácticas pueden comenzar con acciones
+                        sencillas, como cerrar los grifos cuando no se
+                        utilizan, apagar las luces y separar los residuos.
+
+                        <br><br>
+
+                        Cuando estos hábitos se comparten en los centros
+                        educativos, lugares de trabajo y comunidades,
+                        contribuyen a desarrollar una cultura de
+                        responsabilidad ambiental.
+                    </p>
+
+                    <div class="soluciones-mensaje">
+
+                        <p>
+                            <i class="bi bi-lightbulb"></i>
+                            Cada hábito responsable cuenta. Los pequeños
+                            cambios realizados diariamente pueden generar
+                            beneficios importantes para nuestro entorno.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- SEGUNDO BLOQUE: IMAGEN 43 -->
+
+        <div class="solucion-bloque">
+
+            <h3>
+                Contaminación en playas y ecosistemas
+            </h3>
+
+            <p>
+                La acumulación de basura en playas y espacios naturales
+                afecta el entorno y puede perjudicar a los animales y
+                ecosistemas. Los residuos plásticos, envases, bolsas y
+                otros materiales pueden permanecer durante largos períodos
+                en la naturaleza, deteriorando el paisaje y representando
+                un peligro para distintas especies.
+
+                <br><br>
+
+                Cuando estos desechos llegan al agua, pueden ser
+                transportados por las corrientes y afectar los hábitats
+                acuáticos. Algunos animales pueden confundir los residuos
+                con alimentos o quedar atrapados en ellos. Además,
+                la basura acumulada puede contribuir a la obstrucción
+                de canales y sistemas de drenaje.
+
+                <br><br>
+
+                Para prevenir este problema es necesario evitar arrojar
+                desperdicios en playas, ríos y lagunas, utilizar los
+                recipientes destinados para la basura y reducir el
+                consumo de productos plásticos de un solo uso.
+
+                <br><br>
+
+                También es importante promover la educación ambiental
+                y fortalecer la participación ciudadana en el cuidado
+                de los espacios naturales. La protección de estos
+                ecosistemas permite conservar la biodiversidad y
+                mantener los recursos naturales para las futuras
+                generaciones.
+            </p>
+
+            <div class="solucion-imagen">
+
+                <img src="imagenes/img-43.jpg"
+                    alt="Contaminación por residuos en playas y ecosistemas">
+
+            </div>
+
+            <div class="soluciones-mensaje">
+
+                <p>
+                    <i class="bi bi-info-circle"></i>
+                    Proteger los ecosistemas requiere responsabilidad
+                    ciudadana, educación ambiental y una correcta
+                    gestión de los residuos.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- TERCER BLOQUE: IMAGEN 44 -->
+
+        <div class="solucion-bloque">
+
+            <h3>
+                Jornadas de limpieza y participación comunitaria
+            </h3>
+
+            <p>
+                Las jornadas comunitarias de limpieza permiten promover
+                la participación y crear conciencia sobre la importancia
+                de conservar los espacios naturales. Estas actividades
+                reúnen a vecinos, estudiantes, organizaciones y voluntarios
+                que colaboran en la recolección de residuos en playas,
+                parques, calles y otros espacios públicos.
+
+                <br><br>
+
+                Además de mejorar las condiciones del lugar intervenido,
+                estas iniciativas ayudan a identificar los problemas
+                relacionados con la acumulación de basura y motivan
+                a las personas a adoptar comportamientos más responsables.
+
+                <br><br>
+
+                Para que una jornada de limpieza sea efectiva, es
+                importante planificarla previamente, establecer los
+                lugares de recolección, disponer de bolsas y recipientes
+                adecuados y coordinar el traslado de los residuos
+                recolectados hacia los sitios correspondientes.
+
+                <br><br>
+
+                Asimismo, deben aplicarse medidas de seguridad, como
+                utilizar guantes, calzado cerrado y evitar manipular
+                objetos peligrosos o sustancias desconocidas. Los
+                residuos especiales deben ser manejados por personal
+                capacitado.
+
+                <br><br>
+
+                En Managua, las actividades de limpieza comunitaria
+                pueden contribuir a mejorar los espacios públicos,
+                fortalecer la colaboración entre los ciudadanos y
+                promover una mayor conciencia sobre el cuidado
+                del ambiente.
+            </p>
+
+            <div class="solucion-imagen">
+
+                <img src="imagenes/img-44.jpg"
+                    alt="Jornada comunitaria de limpieza en una playa">
+
+            </div>
+
+            <div class="soluciones-mensaje">
+
+                <p>
+                    <i class="bi bi-lightbulb"></i>
+                    Un espacio limpio es resultado del compromiso
+                    compartido entre las personas y su comunidad.
+                    La participación ciudadana es fundamental
+                    para conservar nuestro entorno.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- ==================================
+     PIE DE PÁGINA
+================================== -->
+
+<footer class="footer-principal">
+
+    <div class="container">
+
+        <div class="row gy-4">
+
+            <!-- IDENTIDAD -->
+
+            <div class="col-lg-5 col-md-12">
+
+                <a href="index.html" class="footer-logo">
+
+                    <i class="bi bi-recycle"></i>
+
+                    Managua <span>Respira</span>
+
+                </a>
+
+                <p class="footer-descripcion">
+
+                    Proyecto académico de sensibilización
+                    ambiental sobre contaminación y reciclaje
+                    en Managua, con enfoque en el año 2025.
+
+                </p>
+
+            </div>
+
+
+            <!-- NAVEGACIÓN -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <h4>Explora</h4>
+
+                <ul class="footer-enlaces">
+
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="contaminacion.html">Contaminación</a></li>
+                    <li><a href="situacion-2025.html">Situación 2025</a></li>
+                    <li><a href="tipos-contaminacion.html">Tipos de contaminación</a></li>
+                    <li><a href="reciclaje.html">Reciclaje</a></li>
+                    <li><a href="clasificacion.html">Clasificación</a></li>
+                    <li><a href="soluciones.html">Soluciones</a></li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- INFORMACIÓN -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <h4>Información</h4>
+
+                <p class="footer-texto">
+                    <i class="bi bi-geo-alt"></i>
+                    Managua, Nicaragua
+                </p>
+
+                <p class="footer-texto">
+                    <i class="bi bi-recycle"></i>
+                    Educación y conciencia ambiental
+                </p>
+
+                <p class="footer-texto">
+
+                    <a href="contacto.html">
+                        Conoce nuestro proyecto
+                    </a>
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-final">
+
+            <p>
+                © 2025 Managua Respira |
+                Proyecto educativo ambiental
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
