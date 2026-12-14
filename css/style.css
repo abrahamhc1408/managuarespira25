@@ -1,0 +1,1258 @@
+/* =========================================================
+   MANAGUA RESPIRA - estilos personalizados del proyecto
+   Archivo creado para complementar, no reemplazar, main.css
+   ========================================================= */ :root {
+  --eco-dark:#123d32;
+  --eco:#27865b;
+  --eco-light:#eaf3ec;
+  --eco-lime:#b7d69a;
+  --ink:#24332d;
+  --muted:#66736d;
+  --cream:#f7f8f3;
+  --white:#fff
+}
+
+body {
+  font-family:"DM Sans",sans-serif;
+  color:var(--ink);
+  background:#fff
+}
+
+h1,h2,h3,h4,.sitename {
+  font-family:Manrope,sans-serif;
+  font-weight:800;
+  letter-spacing:-.035em
+}
+
+a {
+  transition:.25s
+}
+
+.header {
+  background:rgba(255,255,255,.97);
+  box-shadow:0 3px 24px rgba(18,61,50,.07);
+  min-height:78px
+}
+
+.logo {
+  gap:10px;
+  text-decoration:none
+}
+
+.brand-mark {
+  width:38px;
+  height:38px;
+  border-radius:12px;
+  background:var(--eco-dark);
+  color:#fff;
+  display:grid;
+  place-items:center;
+  font-size:21px
+}
+
+.sitename {
+  font-size:21px;
+  color:var(--eco-dark)
+}
+
+.sitename b,.footer-logo b {
+  color:var(--eco)
+}
+
+.navmenu a {
+  font-weight:700!important;
+  font-size:13px!important;
+  color:#41534a!important
+}
+
+.navmenu a:hover,.navmenu a.active {
+  color:var(--eco)!important
+}
+
+.hero-home .carousel-item {
+  height:min(690px,76vh);
+  min-height:510px;
+  position:relative
+}
+
+.hero-home .carousel-item img {
+  height:100%;
+  object-fit:cover;
+  filter:saturate(.82)
+}
+
+.hero-shade {
+  position:absolute;
+  inset:0;
+  background:linear-gradient(90deg,rgba(7,31,24,.82),rgba(7,31,24,.35) 58%,rgba(7,31,24,.05))
+}
+
+.carousel-caption {
+  left:10%;
+  right:10%;
+  top:50%;
+  bottom:auto;
+  transform:translateY(-45%);
+  text-align:left;
+  max-width:760px
+}
+
+.eyebrow {
+  display:inline-block;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:.2em;
+  color:#d5ebc6;
+  margin-bottom:17px
+}
+
+.eyebrow.green {
+  color:var(--eco)
+}
+
+.carousel-caption h1 {
+  font-size:clamp(38px,6vw,76px);
+  line-height:1.04;
+  color:#fff;
+  margin-bottom:20px
+}
+
+.carousel-caption h1 em,.section-heading h2 em,.feature-band h2 em,.article-content h2 em,.contact-detail em {
+  color:var(--eco-lime);
+  font-style:normal
+}
+
+.carousel-caption p {
+  font-size:17px;
+  line-height:1.7;
+  color:#f1f5f1;
+  max-width:550px;
+  margin-bottom:27px
+}
+
+.btn-eco {
+  background:var(--eco);
+  border:1px solid var(--eco);
+  border-radius:3px;
+  color:#fff;
+  padding:13px 21px;
+  font-size:13px;
+  font-weight:800
+}
+
+.btn-eco:hover {
+  background:var(--eco-dark);
+  border-color:var(--eco-dark);
+  color:#fff;
+  transform:translateY(-2px)
+}
+
+.carousel-indicators [data-bs-target] {
+  width:25px;
+  height:4px;
+  border:0
+}
+
+.section-pad {
+  padding:100px 0
+}
+
+.section-heading {
+  max-width:720px;
+  margin:0 auto 42px;
+  text-align:center
+}
+
+.section-heading h2,.feature-band h2,.article-content h2,.contact-form h3 {
+  font-size:clamp(30px,4vw,46px);
+  line-height:1.15;
+  color:var(--eco-dark);
+  margin-bottom:18px
+}
+
+.section-heading h2 em,.article-content h2 em {
+  color:var(--eco)
+}
+
+.section-heading p {
+  color:var(--muted);
+  line-height:1.8
+}
+
+.info-card {
+  height:100%;
+  padding:34px 30px;
+  border:1px solid #e7eee8;
+  background:#fff;
+  transition:.3s
+}
+
+.info-card:hover {
+  transform:translateY(-7px);
+  box-shadow:0 18px 45px rgba(18,61,50,.09);
+  border-color:#c9dfce
+}
+
+.icon-circle {
+  width:55px;
+  height:55px;
+  display:grid;
+  place-items:center;
+  background:var(--eco-light);
+  color:var(--eco);
+  font-size:25px;
+  border-radius:50%;
+  margin-bottom:22px
+}
+
+.info-card h3 {
+  font-size:21px;
+  color:var(--eco-dark)
+}
+
+.info-card p,.step-card p {
+  font-size:14px;
+  color:var(--muted);
+  line-height:1.8
+}
+
+.info-card a,.side-card a {
+  color:var(--eco);
+  font-size:13px;
+  font-weight:800;
+  text-decoration:none
+}
+
+.feature-band {
+  background:var(--eco-dark);
+  padding:85px 0;
+  color:#fff
+}
+
+.feature-band h2 {
+  color:#fff
+}
+
+.feature-band p {
+  color:#d8e6dc;
+  line-height:1.9
+}
+
+.feature-img {
+  width:100%;
+  height:360px;
+  object-fit:cover;
+  border-radius:3px
+}
+
+.btn-light-eco {
+  background:#fff;
+  color:var(--eco-dark);
+  border-radius:3px;
+  padding:13px 20px;
+  font-weight:800;
+  font-size:13px
+}
+
+.step-card {
+  height:100%;
+  padding:24px 18px;
+  background:var(--cream);
+  position:relative
+}
+
+.step-card span {
+  font-size:12px;
+  color:var(--eco);
+  font-weight:900
+}
+
+.step-card i {
+  display:block;
+  font-size:27px;
+  color:var(--eco);
+  margin:18px 0
+}
+
+.step-card h3 {
+  font-size:18px;
+  color:var(--eco-dark)
+}
+
+.page-hero {
+  padding:85px 0 75px;
+  background:linear-gradient(120deg,#123d32,#286b4c);
+  color:#fff
+}
+
+.page-hero h1 {
+  font-size:clamp(38px,5vw,60px);
+  max-width:850px
+}
+
+.page-hero p {
+  max-width:690px;
+  color:#e0eee4;
+  font-size:17px;
+  line-height:1.7
+}
+
+.crumb {
+  display:flex;
+  gap:10px;
+  align-items:center;
+  margin-top:25px;
+  font-size:12px;
+  color:#d5e6d9
+}
+
+.crumb a {
+  color:#fff;
+  text-decoration:none
+}
+
+.article-content {
+  max-width:800px
+}
+
+.article-content p {
+  color:#596961;
+  line-height:1.95;
+  margin:18px 0
+}
+
+.article-content h3 {
+  font-size:23px;
+  color:var(--eco-dark);
+  margin-top:32px
+}
+
+.note-box {
+  display:flex;
+  gap:15px;
+  padding:22px;
+  background:var(--eco-light);
+  border-left:4px solid var(--eco);
+  margin:30px 0
+}
+
+.note-box i {
+  font-size:22px;
+  color:var(--eco)
+}
+
+.note-box p {
+  margin:0
+}
+
+.side-card {
+  padding:25px;
+  border:1px solid #e5ece6;
+  margin-bottom:22px
+}
+
+.side-card img {
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  margin-bottom:22px
+}
+
+.side-card h3 {
+  font-size:21px;
+  color:var(--eco-dark)
+}
+
+.side-card p {
+  font-size:14px;
+  line-height:1.8;
+  color:var(--muted)
+}
+
+.side-green {
+  background:var(--eco-dark);
+  color:#fff
+}
+
+.side-green i {
+  font-size:30px;
+  color:var(--eco-lime)
+}
+
+.side-green h3 {
+  color:#fff
+}
+
+.side-green p {
+  color:#d8e6dc
+}
+
+.contact-form {
+  padding:35px;
+  background:var(--cream)
+}
+
+.contact-form h3 {
+  font-size:30px
+}
+
+.contact-form p {
+  color:var(--muted)
+}
+
+.contact-form label {
+  display:block;
+  font-size:12px;
+  font-weight:800;
+  margin-bottom:7px
+}
+
+.contact-form .form-control {
+  border:1px solid #dce5dd;
+  border-radius:2px;
+  padding:12px
+}
+
+.contact-form .form-control:focus {
+  border-color:var(--eco);
+  box-shadow:0 0 0 3px rgba(39,134,91,.1)
+}
+
+.form-notice {
+  margin-top:12px;
+  color:var(--eco-dark);
+  font-size:13px
+}
+
+.contact-detail {
+  display:flex;
+  gap:15px;
+  align-items:center;
+  margin:25px 0
+}
+
+.contact-detail i {
+  width:44px;
+  height:44px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  background:var(--eco-light);
+  color:var(--eco);
+  font-size:20px
+}
+
+.contact-detail b,.contact-detail span {
+  display:block
+}
+
+.contact-detail span {
+  font-size:13px;
+  color:var(--muted)
+}
+
+.footer {
+  background:#0d2c24;
+  color:#d8e6dc;
+  padding:65px 0 20px
+}
+
+.footer-logo {
+  font-family:Manrope,sans-serif;
+  font-size:24px;
+  font-weight:800;
+  color:#fff;
+  text-decoration:none
+}
+
+.footer p {
+  color:#b8cbc0;
+  line-height:1.8;
+  font-size:14px;
+  margin-top:18px
+}
+
+.footer h4 {
+  font-size:15px;
+  color:#fff;
+  letter-spacing:0
+}
+
+.footer-links {
+  list-style:none;
+  padding:0
+}
+
+.footer-links li {
+  margin:12px 0
+}
+
+.footer-links a {
+  color:#c6d7cc;
+  text-decoration:none;
+  font-size:14px
+}
+
+.footer-links a:hover {
+  color:var(--eco-lime)
+}
+
+.copyright {
+  border-top:1px solid rgba(255,255,255,.13);
+  margin-top:35px;
+  padding-top:20px;
+  text-align:center;
+  font-size:12px;
+  color:#9db5a6
+}
+
+.scroll-top {
+  background:var(--eco);
+  border-radius:3px
+}
+
+.mobile-nav-toggle {
+  color:var(--eco-dark)
+}
+
+@media(max-width:767px) {
+  .hero-home .carousel-item {
+    min-height:570px;
+    height:72vh
+  }
+
+  .carousel-caption {
+    left:9%;
+    right:9%;
+    top:48%
+  }
+
+  .carousel-caption p {
+    font-size:15px
+  }
+
+  .section-pad {
+    padding:70px 0
+  }
+
+  .feature-band {
+    padding:65px 0
+  }
+
+  .feature-img {
+    height:260px
+  }
+
+  .page-hero {
+    padding:65px 0 55px
+  }
+
+  .contact-form {
+    padding:24px
+  }
+
+}
+
+/* =================================
+   PIE DE PAGINA - MANAGUA RESPIRA
+================================= */
+
+.footer-principal {
+    background-color: #123D32;
+    padding: 55px 0 20px;
+    color: #FFFFFF;
+    width: 100%;
+}
+
+/* LOGOTIPO */
+
+.footer-logo {
+    display: inline-block;
+    color: #FFFFFF;
+    font-size: 25px;
+    font-weight: 700;
+    text-decoration: none;
+    margin-bottom: 18px;
+}
+
+.footer-logo i {
+    color: #A8D5B5;
+    margin-right: 8px;
+}
+
+.footer-logo span {
+    color: #A8D5B5;
+}
+
+/* DESCRIPCION */
+
+.footer-descripcion {
+    color: #FFFFFF;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 390px;
+}
+
+/* TITULOS */
+
+.footer-principal h4 {
+    color: #A8D5B5;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* ENLACES */
+
+.footer-enlaces {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-enlaces li {
+    margin-bottom: 12px;
+}
+
+.footer-enlaces a,
+.footer-texto a {
+    color: #FFFFFF;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-enlaces a:hover,
+.footer-texto a:hover {
+    color: #A8D5B5;
+    padding-left: 4px;
+}
+
+/* INFORMACION */
+
+.footer-texto {
+    color: #FFFFFF;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 14px;
+}
+
+.footer-texto i {
+    color: #A8D5B5;
+    margin-right: 8px;
+}
+
+/* COPYRIGHT */
+
+.footer-final {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    margin-top: 35px;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-final p {
+    color: #FFFFFF;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* ADAPTACION A CELULARES */
+
+@media (max-width: 767px) {
+    .footer-principal {
+        padding: 40px 20px 20px;
+    }
+
+    .footer-logo {
+        font-size: 22px;
+    }
+
+    .footer-final {
+        margin-top: 25px;
+    }
+}
+
+
+/* ==========================================
+   REDISEÑO PAGINA CONTAMINACION
+   IDENTIDAD MANAGUA RESPIRA
+========================================== */
+
+.contam-hero {
+    background: #123D32;
+    padding: 65px 0;
+    color: #FFFFFF;
+}
+
+.contam-etiqueta {
+    color: #A8D5B5;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.contam-hero h1 {
+    color: #FFFFFF;
+    font-size: clamp(36px, 5vw, 55px);
+    font-weight: 800;
+    margin: 20px 0;
+}
+
+.contam-hero p {
+    color: #FFFFFF;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 580px;
+}
+
+/* FOTOGRAFIA CON DEGRADADO */
+
+.contam-imagen-portada {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.contam-imagen-portada img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.contam-imagen-portada::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(18,61,50,0.55),
+        rgba(18,61,50,0.05)
+    );
+}
+
+/* RUTA */
+
+.contam-ruta {
+    background: #F3F8F4;
+    padding: 14px 0;
+    font-size: 14px;
+}
+
+.contam-ruta a {
+    color: #27865B;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.contam-ruta span {
+    color: #52665B;
+    margin: 0 5px;
+}
+
+/* INTRODUCCION */
+
+.contam-introduccion {
+    padding: 65px 0 45px;
+    text-align: center;
+}
+
+.contam-subtitulo {
+    color: #27865B;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.contam-introduccion h2 {
+    color: #123D32;
+    font-size: 34px;
+    font-weight: 800;
+    margin: 18px auto 35px;
+    max-width: 750px;
+}
+
+.contam-puntos {
+    max-width: 800px;
+    margin: auto;
+}
+
+.contam-puntos p {
+    color: #52665B;
+    font-size: 16px;
+    line-height: 1.8;
+    padding: 12px;
+    border-bottom: 1px solid #DCE9DF;
+}
+
+.contam-puntos p span {
+    color: #27865B;
+    font-weight: 800;
+    margin-right: 10px;
+}
+
+/* SECCIONES TEMATICAS */
+
+.contam-tema {
+    text-align: center;
+    padding: 35px 0 45px;
+}
+
+.contam-tema:nth-of-type(even) {
+    background: #F5F9F5;
+}
+
+.contam-tema h3 {
+    color: #123D32;
+    font-size: 27px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.contam-imagen-tema {
+    width: 100%;
+    max-width: 520px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto 22px;
+}
+
+.contam-descripcion {
+    max-width: 760px;
+    margin: auto;
+}
+
+.contam-descripcion p {
+    color: #52665B;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.contam-tema-final {
+    padding-bottom: 75px;
+}
+
+/* ADAPTACION A CELULARES */
+
+@media (max-width: 768px) {
+
+    .contam-hero {
+        padding: 45px 0;
+    }
+
+    .contam-hero h1 {
+        font-size: 37px;
+    }
+
+    .contam-imagen-portada img {
+        height: 210px;
+    }
+
+    .contam-introduccion h2 {
+        font-size: 27px;
+    }
+
+    .contam-tema h3 {
+        font-size: 23px;
+    }
+
+    .contam-imagen-tema {
+        height: 210px;
+    }
+
+}
+
+
+
+.situacion-hero {
+    background: linear-gradient(120deg, #123D32, #286B4C);
+    padding: 75px 0;
+    color: #FFFFFF;
+}
+
+.situacion-etiqueta {
+    color: #B7D69A;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.situacion-hero h1 {
+    color: #FFFFFF;
+    font-size: clamp(35px, 5vw, 54px);
+    font-weight: 800;
+    margin: 20px 0;
+}
+
+.situacion-hero p {
+    color: #E0EEE4;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.situacion-carousel {
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(0,0,0,.18);
+}
+
+.situacion-carousel .carousel-item img {
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+    display: block;
+}
+
+.situacion-carousel .carousel-control-prev,
+.situacion-carousel .carousel-control-next {
+    width: 12%;
+}
+
+/* INTRODUCCION */
+
+.situacion-intro {
+    text-align: center;
+    padding: 75px 0 55px;
+}
+
+.situacion-subtitulo {
+    color: #27865B;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.situacion-intro h2,
+.situacion-dato h2,
+.situacion-plantas h2,
+.situacion-parque h2,
+.situacion-galeria-final h2 {
+    color: #123D32;
+    font-size: clamp(26px, 4vw, 36px);
+    font-weight: 800;
+    margin: 15px auto 25px;
+    text-align: center;
+}
+
+.situacion-intro p {
+    color: #66736D;
+    max-width: 780px;
+    margin: auto;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+/* SECCION DE MONITOREOS */
+
+.situacion-dato {
+    background: #F5F9F5;
+    padding: 65px 0;
+}
+
+.situacion-imagen-principal {
+    width: 100%;
+    max-width: 650px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin: 25px auto;
+    border-radius: 10px;
+}
+
+/* GALERIAS */
+
+.situacion-galeria {
+    display: grid;
+    gap: 22px;
+    margin: 35px auto 0;
+}
+
+.situacion-galeria img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 9px;
+    display: block;
+    transition: transform .3s ease;
+}
+
+.situacion-galeria img:hover {
+    transform: translateY(-5px);
+}
+
+.dos-columnas {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 850px;
+}
+
+.tres-columnas {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/* PLANTAS Y REFORESTACION */
+
+.situacion-plantas {
+    padding: 75px 0;
+    text-align: center;
+}
+
+.situacion-carousel-grande {
+    max-width: 800px;
+    margin: 35px auto 0;
+}
+
+.situacion-carousel-grande .carousel-item img {
+    height: 400px;
+}
+
+/* PARQUE */
+
+.situacion-parque {
+    background: #F5F9F5;
+    padding: 70px 0;
+}
+
+/* GALERIA FINAL */
+
+.situacion-galeria-final {
+    padding: 70px 0 85px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .situacion-hero {
+        padding: 50px 0;
+    }
+
+    .situacion-carousel .carousel-item img {
+        height: 230px;
+    }
+
+    .situacion-carousel-grande .carousel-item img {
+        height: 260px;
+    }
+
+    .situacion-galeria {
+        gap: 13px;
+    }
+
+    .dos-columnas,
+    .tres-columnas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .situacion-galeria img {
+        height: 170px;
+    }
+
+    .situacion-imagen-principal {
+        height: 230px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .dos-columnas,
+    .tres-columnas {
+        grid-template-columns: 1fr;
+    }
+
+    .situacion-galeria img {
+        height: 220px;
+    }
+
+}
+
+.reciclaje-hero h1,
+.reciclaje-hero p,
+.reciclaje-hero .crumb,
+.reciclaje-hero .crumb a,
+.reciclaje-hero .eyebrow {
+    color: #ffffff !important;
+}
+
+.imagen-degradado {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.imagen-degradado img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.imagen-degradado::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        110deg,
+        rgba(13, 55, 42, 0.85),
+        rgba(24, 105, 70, 0.15)
+    );
+    pointer-events: none;
+}
+
+/* AJUSTE DE LA IMAGEN ECO BANCO */
+
+.iniciativa-destacada .col-lg-6 img {
+    width: 100%;
+    max-width: 420px;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    border-radius: 15px;
+}
+
+/* PORTADA */
+.clasificacion-hero {
+    position: relative;
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(120deg, #0a3023, #286b4b);
+    color: white;
+    overflow: hidden;
+}
+
+.clasificacion-hero h1 {
+    max-width: 650px;
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(2.3rem, 5vw, 4rem);
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+.clasificacion-hero p {
+    max-width: 550px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.clasificacion-hero .eyebrow {
+    color: #b9e5bd;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* IMAGEN A LA DERECHA */
+.hero-imagen {
+    position: relative;
+    height: 340px;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.hero-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* DEGRADADO */
+.hero-imagen::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(10, 48, 35, 0.65),
+        rgba(10, 48, 35, 0.05),
+        transparent
+    );
+}
+
+@media (max-width: 767px) {
+    .clasificacion-hero {
+        padding: 55px 0;
+    }
+
+    .hero-imagen {
+        height: 230px;
+    }
+}
+
+/* LETRAS BLANCAS EN LA PORTADA */
+.clasificacion-hero h1,
+.clasificacion-hero p,
+.clasificacion-hero .eyebrow {
+    color: #ffffff !important;
+}
+
+/* =================================
+   AJUSTE DE IMÁGENES Y CUADRÍCULAS
+================================= */
+
+/* Todas las imágenes de las secciones */
+.solucion-imagen {
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+    border-radius: 16px;
+    position: relative;
+    background-color: #e8eee9;
+}
+
+/* La imagen ocupa todo el espacio */
+.solucion-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border-radius: 16px;
+}
+
+/* Imagen de portada */
+.soluciones-portada-img {
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+    border-radius: 18px;
+    position: relative;
+}
+
+.soluciones-portada-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* Mantener las columnas alineadas */
+.solucion-bloque .row {
+    align-items: center;
+}
+
+/* Ajuste para celulares */
+@media (max-width: 767px) {
+
+    .solucion-imagen {
+        height: 230px;
+    }
+
+    .soluciones-portada-img {
+        height: 240px;
+    }
+
+}
+
+/* Ajuste para pantallas medianas */
+@media (min-width: 768px) and (max-width: 991px) {
+
+    .solucion-imagen {
+        height: 280px;
+    }
+
+}

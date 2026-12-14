@@ -1,0 +1,27 @@
+MANAGUA RESPIRA - PROYECTO DISEÑO DIGITAL IV
+
+INICIO RAPIDO
+1. Descomprime el ZIP completo.
+2. En Dreamweaver, ve a Sitio > Nuevo sitio.
+3. Nombre: Managua Respira - Contaminacion y Reciclaje 2025.
+4. Carpeta raiz local: selecciona la carpeta Managua_Respira_2025.
+5. Abre index.html y usa Vista en vivo para revisar el sitio.
+
+ARCHIVOS PRINCIPALES
+- index.html: portada con carrusel Bootstrap.
+- contaminacion.html, situacion-2025.html, tipos-contaminacion.html, reciclaje.html, clasificacion.html, soluciones.html y contacto.html: siete paginas internas.
+- assets/css/main.css: estilos originales de Active, conservados.
+- assets/css/style.css: estilos personalizados del proyecto.
+- assets/js/main.js: JavaScript original de la plantilla.
+- assets/js/site.js: interacciones añadidas al proyecto.
+
+CARRUSEL
+El carrusel de inicio cambia automáticamente cada 2.5 segundos. El intervalo se configura en index.html con data-bs-interval="2500". Tiene controles e indicadores.
+
+IMPORTANTE
+- Se conserva la distribución base de Active y sus recursos locales. Se personalizaron textos, navegación, portada y estilos.
+- Las fotografías que venían con Active se mantienen como imágenes provisionales; sustitúyanlas por fotografías pertinentes a Managua y al reciclaje, respetando derechos de autor.
+- El contenido de 2025 es introductorio y no inventa estadísticas locales. Añadan datos y citas verificables antes de entregar.
+- El formulario es demostrativo; no envía ni guarda mensajes.
+- La plantilla original incluye componentes y recursos que pueden no utilizarse en todas las páginas. Se conservan para facilitar la edición en Dreamweaver.
+- Revisar nombres de integrantes, docente y requisitos finales del curso antes de publicar.

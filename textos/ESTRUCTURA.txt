@@ -1,0 +1,10 @@
+Estructura del proyecto Managua Respira 2025
+
+css/       Hojas de estilo CSS
+imagenes/  Fotografias, iconos e imagenes
+js/        Archivos JavaScript
+textos/    Documentacion e instrucciones
+vendor/    Librerias externas de Bootstrap e iconos
+forms/     Procesadores de formularios originales
+
+Los archivos HTML principales se mantienen en la carpeta raiz para facilitar su apertura en Dreamweaver.
